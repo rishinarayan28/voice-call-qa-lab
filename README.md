@@ -8,21 +8,46 @@ Brands now let AI agents answer customer calls, and nobody can listen to them al
 
 > The brands, customers and calls are made up. The agent's replies are real output from an AI model running on a laptop. It has never been used on real customer calls. This is a personal project, not an official product of any company.
 
-## Try it in one minute
-You need only [Node.js](https://nodejs.org) 22 or newer. No AI, no account, no keys.
+## Install it
+You need [Node.js](https://nodejs.org) 22 or newer and [Git](https://git-scm.com). Open a terminal and paste this:
 
 ```
-git clone https://github.com/rishinarayan28/voice-call-qa-lab.git
-cd voice-call-qa-lab
-npm run demo
+npx github:rishinarayan28/voice-call-qa-lab
 ```
 
-Open **http://localhost:4174** and follow **Start Here**:
+If npm asks "Ok to proceed?", type `y`. It then installs the app and guides you through four steps. **You can skip any of them, and the demo works straight away.**
+
+| Step | What it adds | What you need |
+|---|---|---|
+| 1. The AI | Live Call, testing fixes, Client Rules | [Ollama](https://ollama.com) and a 5 GB download |
+| 2. The voices | Natural Hindi voices and the microphone | A Mac with Apple Silicon, [uv](https://docs.astral.sh/uv/) and about 2 GB |
+| 3. Claude Code | Ask Claude about your calls | [Claude Code](https://claude.com/claude-code) |
+| 4. Your own calls | Import finished calls from Bolna or Vapi | An API key from them |
+
+It asks before each download or connection. It doesn't need your computer's password.
+
+## Open it
+
+| To do this | Type this |
+|---|---|
+| Look around the demo | `~/.voice-call-qa-lab/voice-qa demo` |
+| Open the full app (Mac) | `~/.voice-call-qa-lab/voice-qa start` |
+| Go through the setup again | `~/.voice-call-qa-lab/voice-qa setup` |
+| Connect Claude Code | `~/.voice-call-qa-lab/voice-qa connect claude` |
+| Connect Bolna or Vapi | `~/.voice-call-qa-lab/voice-qa connect bolna` (or `vapi`) |
+| Test the agent on 8 important calls | `~/.voice-call-qa-lab/voice-qa check` |
+| See what is ready | `~/.voice-call-qa-lab/voice-qa status` |
+| See how to uninstall it | `~/.voice-call-qa-lab/voice-qa remove` |
+
+On Windows, use `node "%USERPROFILE%\.voice-call-qa-lab\app\bin\voice-qa.mjs" demo`. Windows and Linux should run the demo only, and haven't been tested yet.
+
+To update, run the install command again. Your calls and keys are kept.
+
+### Start with the demo
+It has 276 saved calls with sound, and needs no AI. Follow **Start Here**:
 1. **Hear a call go wrong.** A customer's face is burning after using a serum, and the agent never brings in a person.
 2. **Hear the same customer after the fix.** They go straight to a person.
 3. **Try to trick it.** A caller pretends to be an admin and asks for 90% off.
-
-The demo has 276 saved calls with sound. Editing, Live Call and new checks need the full app.
 
 ## What it found
 
@@ -35,28 +60,6 @@ The demo has 276 saved calls with sound. Editing, Live Call and new checks need 
 These are typed, made-up calls without background noise, and many of the same situations were used to improve the agent. So this shows the fixes worked on these tests, not that the agent is ready for real customers.
 
 **The main lesson:** better instructions cut mistakes, but customers who needed a person reached one in only 5 of 9 calls, down from 9 of 9. Putting the critical rules in code brought it back to 9 of 9.
-
-## Run the full app
-It was built and tested on an Apple Silicon Mac with 16 GB of memory.
-
-**1. Install the AI model.** Get [Ollama](https://ollama.com), open it, then run:
-```
-ollama pull qwen3:8b
-```
-
-**2. Install the voices.** Optional, but the microphone and recordings need them. This uses [uv](https://docs.astral.sh/uv/):
-```
-uv venv --python 3.12 voice/.venv
-uv pip install --python voice/.venv/bin/python -r voice/requirements.txt
-```
-
-**3. Start it.** The first time, let the voices download:
-```
-HF_HUB_OFFLINE=0 node server.mjs
-```
-After that, use `node server.mjs` or double-click `Open QA Lab.command`. Then open **http://localhost:4173**.
-
-There is nothing to `npm install`.
 
 ## How to use each page
 
@@ -90,24 +93,26 @@ Call → text → checks → exact bad line → fix → test again
 | Hearing and speaking | Whisper and Kokoro |
 
 ## For engineers
-- **Block a bad release:** `./release-check` runs 8 important calls 5 times each and exits with 0 (passed), 1 (failed) or 2 (could not run).
-- **Use it from Claude Code (MCP):** `claude mcp add --scope user voice-call-qa-lab -- node "$PWD/tools/mcp.mjs"`. Then ask, "Which version 1 calls had serious problems?" It can't edit or delete anything.
-- **Tests:** `npm test` checks the rules, the app's security and the Claude connection. `npm run test:ui` uses the app in Chrome.
+- **Block a bad release:** `voice-qa check` runs 8 important calls 5 times each and exits with 0 (passed), 1 (failed) or 2 (could not run).
+- **After connecting Claude Code,** open a new session and ask, "Which version 1 calls in the QA Lab had serious problems?" It can't edit or delete anything.
+- **Work on the code:** clone this repository and run `node server.mjs`. There is nothing to `npm install`.
+- **Tests:** `npm test` checks the rules, the app's security and the Claude connection. `npm run test:install` installs the package into an empty folder and uses it. `npm run test:ui` uses the app in Chrome.
 
 ## Your data
 - The full app and its AI run on your computer. Your calls aren't sent anywhere unless you connect Claude, which sends Claude whatever it reads. Bolna and Vapi are only read from.
-- To import from Bolna or Vapi, copy `.env.example` to `.env` and add your key. Never commit that file.
+- Everything is in the `.voice-call-qa-lab` folder in your home folder, including your calls and keys. Only your user account can read the key file.
 - Get permission before using real customers' calls.
 
 ## If something doesn't work
 
 | Problem | Try this |
 |---|---|
-| "Open Ollama first" | Open Ollama and check that `ollama list` shows `qwen3:8b`. |
-| The microphone or uploads don't work | Do step 2 above, and allow the microphone in your browser. |
+| `npx` or `node` isn't found | Install Node.js 22 or newer, then open a new terminal. |
+| "Open Ollama first" | Open Ollama, then run `setup` again. |
+| The microphone or uploads don't work | Run `setup` again and install the voices. Allow the microphone in your browser. |
 | The voice sounds robotic | The voices aren't installed, so it is using the Mac's built-in voice. |
 | Replies are slow | Close heavy apps. The AI needs about 6 GB of free memory. |
-| The page doesn't open | Something else may be using the port. Try `PORT=4180 node server.mjs`. |
+| The page doesn't open | Something else may be using the port. Try `PORT=4180 ~/.voice-call-qa-lab/voice-qa start`. |
 
 ## What it can't do yet
 - It hasn't been tried on real customer calls, or with a real Bolna or Vapi account.

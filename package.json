@@ -5,13 +5,15 @@
   "type": "module",
   "description": "Review, correct and retest AI voice calls on a timeline.",
   "engines": { "node": ">=22" },
-  "bin": { "qa": "tools/qa.mjs" },
+  "bin": { "voice-qa": "bin/voice-qa.mjs" },
+  "files": ["bin", "agent", "lib", "public", "tools", "voice/words.txt", "voice/worker.py", "voice/requirements.txt", "data/runs", "data/tags", "data/noisy.json", "data/passrate.json", "data/results.json", "data/tagger.json", "demo/site", "docs", "licenses", "server.mjs"],
   "scripts": {
     "demo": "node tools/serve-demo.mjs",
     "test:demo": "node test/demo.mjs",
     "qa": "node tools/qa.mjs test",
     "start": "node server.mjs",
     "test": "node --test test/checks.test.mjs test/app-security.test.mjs test/mcp.test.mjs",
+    "test:install": "node --test test/install.test.mjs",
     "test:ui": "node test/ui.mjs && node test/ui-more.mjs",
     "calls": "node tools/run-calls.mjs"
   }

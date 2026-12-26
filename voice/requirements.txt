@@ -1,2 +1,5 @@
-kokoro-mlx
-faster-whisper
+kokoro-mlx==0.1.4
+faster-whisper==1.2.1
+ctranslate2==4.9.5
+mlx==0.33.0
+misaki==0.9.4

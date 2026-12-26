@@ -12,7 +12,7 @@ import * as cr from "./lib/promises.mjs"; import { health, csv } from "./lib/hea
 import { toRoman } from "./lib/hindi.mjs";
 import { checkTurns, words } from "./lib/checks.mjs";
 import { ACTIONS, MODEL, agentReply, warmModel, guarded, loadScript, modelReady } from "./lib/agent.mjs";
-try { process.loadEnvFile(new URL(".env", import.meta.url)); } catch {} // optional: platform keys
+try { process.loadEnvFile(process.env.QA_HOME ? process.env.QA_HOME.replace(/\/?$/, "/.env") : new URL(".env", import.meta.url)); } catch {} // optional: platform keys
 const PORT = +(process.env.PORT || 4173), HOSTS = new Set([`127.0.0.1:${PORT}`, `localhost:${PORT}`]);
 const FILES = { "/": ["index.html", "text/html"], "/app.js": ["app.js", "text/javascript"], "/style.css": ["style.css", "text/css"], "/mic.js": ["mic.js", "text/javascript"], "/more.js": ["more.js", "text/javascript"], "/start.js": ["start.js", "text/javascript"], "/fix.js": ["fix.js", "text/javascript"], "/health.js": ["health.js", "text/javascript"], "/rules.js": ["rules.js", "text/javascript"], "/lab.js": ["lab.js", "text/javascript"], "/dm-sans.woff2": ["dm-sans.woff2", "font/woff2"] };
 const HEAD = { "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer", "Cross-Origin-Resource-Policy": "same-origin", "Cache-Control": "no-store",

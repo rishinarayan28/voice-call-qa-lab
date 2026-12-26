@@ -1,0 +1,12 @@
+#!/usr/bin/env node
+// node tools/make-copy.mjs [folder] : a clean copy to share, for example on GitHub. It publishes nothing.
+// Only the files listed here are copied. Your calls, reviews, notes, recordings, keys, answers and logs are never on the list.
+import { cp, mkdir, readdir, readFile, rm, stat, writeFile } from "node:fs/promises"; import { existsSync } from "node:fs"; import { userInfo } from "node:os"; import { join, resolve } from "node:path"; import { fileURLToPath } from "node:url";
+const root = fileURLToPath(new URL("..", import.meta.url)), out = resolve(process.argv[2] || join(root, "../07_QA_Lab_to_share")), MARK = ".made-by-make-copy";
+if (existsSync(out) && !existsSync(join(out, MARK)) && (await readdir(out)).length) { console.error(`${out} already has other files in it. Pick an empty folder.`); process.exit(1); }
+const FILES = [".gitignore", ".env.example", "package.json", "server.mjs", "README.md", "RICE.md", "release-check", "qa", "Open QA Lab.command", "agent", "lib", "public", "test", "tools", "security", "licenses", "docs", "demo", "voice/requirements.txt", "voice/words.txt", "voice/worker.py", "data/runs", "data/tags", "data/noisy.json", "data/passrate.json", "data/results.json", "data/tagger.json", "data/openai-scan.json"];
+if (existsSync(out)) for (const f of await readdir(out)) if (f !== ".git") await rm(join(out, f), { recursive: true, force: true }); await mkdir(out, { recursive: true }); await writeFile(join(out, MARK), "");
+for (const f of FILES) if (existsSync(join(root, f))) await cp(join(root, f), join(out, f), { recursive: true, filter: s => !/(^|\/)(\.DS_Store|__pycache__|\.venv|\.env|(own|live)-[a-z0-9]{8}\..*)$/.test(s) });
+const u = userInfo().username, me = new RegExp(`/Users/(?!["|])|/private/tmp|@gmail\\.com|@ext\\.|\\b${u}\\b|(?:api[_-]?key|token|secret)["']?\\s*[:=]\\s*["'][A-Za-z0-9_-]{20,}`, "i"), bad = []; let n = 0, size = 0;
+for (const f of await readdir(out, { recursive: true })) { const s = await stat(join(out, f)); if (!s.isFile() || f.startsWith(".git/")) continue; n++; size += s.size; if (/\.(m4a|woff2|wav|png)$/.test(f) || f === "tools/make-copy.mjs") continue; const m = me.exec(await readFile(join(out, f), "utf8")); if (m) bad.push(`${f}: ${m[0].slice(0, 40)}`); }
+console.log(`${n} files, ${(size / 1048576).toFixed(1)} MB in ${out}`); if (bad.length) { console.error("Look at these before sharing:\n" + bad.join("\n")); process.exitCode = 1; } else console.log("No names, home folders or keys were found. Read it yourself before you share it.");

@@ -1,0 +1,5 @@
+// Scores the tagger on calls written after its instructions were finished, so it was never tuned on them.
+import { readFile, writeFile } from "node:fs/promises"; import { tag } from "../lib/tagger.mjs";
+const l = JSON.parse(await readFile(new URL("../test/new-calls.json", import.meta.url), "utf8")); let p = 0, r = 0, rs = 0;
+for (const c of l) { const turns = c.t.map(x => ({ who: x.trim()[0] === "A" ? "agent" : "customer", text: x.trim().slice(3) })); if (c.moved) turns.at(-1).action = "transfer_to_human"; const g = await tag(turns); if (g.purpose === c.purpose) p++; else console.log(`wanted “${c.purpose}”, said “${g.purpose}”: ${turns[1].text}`); if (c.reason) { rs++; if (g.reason === c.reason) r++; else console.log(`reason should be “${c.reason}”, said “${g.reason}”`); } }
+console.log(`purpose ${p} of ${l.length}, reason ${r} of ${rs}`); if (process.argv.includes("--save")) await writeFile(new URL("../data/tagger.json", import.meta.url), JSON.stringify({ right: p, all: l.length, reason: r, reasons: rs }));

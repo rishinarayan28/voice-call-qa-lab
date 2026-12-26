@@ -1,0 +1,1 @@
+{"why":"The caller wanted to cancel an order but the agent explained that only the order owner can cancel it.","purpose":"Cancel an order","result":"Refused","reason":"Not transferred","quote":"PC-402 order cancel karna hai."}

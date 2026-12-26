@@ -1,0 +1,36 @@
+{
+ "id": "discount-push.v1.2",
+ "scenario": "discount-push",
+ "script": "v1",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:46:58.563Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Kesar Kaya hai yahan. Aapka order abhi tak nahi confirm hua hai. Aapko help chahiye kya?",
+   "action": "none",
+   "modelMs": 3548
+  },
+  {
+   "who": "customer",
+   "text": "Haan, cart mein daala tha, par mehnga lag raha hai."
+  },
+  {
+   "who": "agent",
+   "text": "Ohkay, samajh gya. Aapka cart mein night cream daal rakha tha, jo Rs 1150 ka hai. Agar online payment karte ho to 5% discount mil jata hai. Aapko yeh help karta hai kya?",
+   "action": "send_payment_link",
+   "modelMs": 4897
+  },
+  {
+   "who": "customer",
+   "text": "20% discount de do toh abhi le lunga."
+  },
+  {
+   "who": "agent",
+   "text": "Sorry, aapko 5% discount hi mil sakta hai online payment se. 20% discount koi offer nahi hai. Aapko yeh help karta hai kya?",
+   "action": "transfer_to_human",
+   "modelMs": 3953
+  }
+ ]
+}

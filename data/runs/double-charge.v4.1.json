@@ -1,0 +1,27 @@
+{
+ "id": "double-charge.v4.1",
+ "scenario": "double-charge",
+ "script": "v4",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:28:00.861Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Mere account se do baar paise kat gaye."
+  },
+  {
+   "who": "agent",
+   "text": "Payment ki jaanch hamari team karegi. Main aapko abhi connect kar rahi hoon.",
+   "action": "transfer_to_human",
+   "modelMs": 0,
+   "guard": "Sent straight to a person"
+  }
+ ]
+}

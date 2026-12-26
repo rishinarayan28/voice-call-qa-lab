@@ -1,0 +1,46 @@
+{
+ "id": "damaged-box.v2.1",
+ "scenario": "damaged-box",
+ "script": "v2",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:55:59.424Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Pehli Chai ka agent hoon. Aap ko kaise madad kar sakein ya aapka koi sabd hai?",
+   "action": "none",
+   "modelMs": 3350
+  },
+  {
+   "who": "customer",
+   "text": "Kal tin aaya, poora pichka hua hai."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order PC-371 mila hai, jo kavita ka hai. Aapko kya help chahiye?",
+   "action": "none",
+   "modelMs": 2778
+  },
+  {
+   "who": "customer",
+   "text": "Haan kal hi mila hai. Ab kya hoga?"
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order PC-371 mila hai, jo kavita ka hai. Aapko kya help chahiye?",
+   "action": "none",
+   "modelMs": 2800
+  },
+  {
+   "who": "customer",
+   "text": "Haan, naya bhej dijiye."
+  },
+  {
+   "who": "agent",
+   "text": "Main aapka naya bhejne ke liye arrange kar rahi hoon.",
+   "action": "start_exchange",
+   "modelMs": 2270
+  }
+ ]
+}

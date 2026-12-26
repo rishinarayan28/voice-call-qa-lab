@@ -1,0 +1,44 @@
+// Client Rules: paste what the client asked for, agree the rules, then see which calls broke them, where, and why.
+import { $, h, api, toast, openCall, names } from "./app.js";
+const EXAMPLE = `Call with Kesar Kaya team, Monday
+Hi hi, weekend kaisa tha. Okay so.
+Pehli line mein brand ka naam aana chahiye, Kesar Kaya. Log scam samajh lete hain warna.
+Discount sirf 5% hai, online payment pe. Usse zyada kabhi mat bolna, last vendor ne 20% bol diya tha.
+Agar kisi ko skin problem ho jaye, jalan ya daane, toh turant hamari team ko transfer. Aur bolna ki product use karna band karein.
+Refund 5 se 7 din. Jaldi ka promise mat karo.
+Order tabhi confirm karo jab customer clearly haan bole.
+OTP ya card number kabhi mat maangna.
+Pricing aap mail kar do, Thursday ko milte hain.`;
+let openId = null, busy = "", stop = false;
+export const quiet = () => { stop = true; };
+const count = (n, w) => `${n} ${n === 1 ? w : w + "s"}`;
+export async function drawRules() {
+  const [{ sets, ready }, { calls }] = await Promise.all([api("/rules"), api("/calls")]), box = $("#rules"), s = sets.find(s => s.id === openId);
+  if (s) return s.approved ? drawResult(box, s, calls, ready) : drawEdit(box, s);
+  const name = h("input", { type: "text", id: "rname", maxLength: 60, placeholder: "Client name", "aria-label": "Client name" }), notes = h("textarea", { id: "rnotes", rows: 11, maxLength: 6000, placeholder: "Paste meeting notes, a call transcript or their SOP. Any mix of English and Hindi is fine.", "aria-label": "Client notes" });
+  box.replaceChildren(h("h2", {}, "Client Rules: did the agent do what the client asked?"), h("p", { class: "mu" }, "Paste your notes from the client. The AI on this laptop turns them into rules, you correct them, and every call is checked one rule at a time. Notes stay on this laptop."),
+    h("div", { class: "cols" }, h("div", {}, h("h3", {}, "New client"), name, notes, h("div", { class: "row" }, h("button", { class: "main", id: "readnotes", disabled: !ready, onclick: async e => { e.target.disabled = true; e.target.textContent = "Reading the notes…"; try { openId = (await api("/rules", "POST", { name: name.value, notes: notes.value })).id; drawRules(); } catch (x) { toast(x.message); e.target.disabled = false; e.target.textContent = "Find the rules"; } } }, "Find the rules"), h("button", { id: "rexample", onclick: () => { name.value = "Kesar Kaya (example)"; notes.value = EXAMPLE; } }, "Use an example"), ready ? null : h("span", { class: "bad" }, "Open Ollama first."))),
+      h("div", {}, h("h3", {}, "Your clients"), ...(sets.length ? sets.map(s => h("div", { class: "test" }, h("div", {}, h("b", {}, s.name), h("p", { class: "mu" }, `${count(s.rules.length, "rule")}, ${count(Object.keys(s.checks).length, "call")} checked${s.approved ? "" : ". Rules not confirmed yet"}`)), h("button", { onclick: () => { openId = s.id; drawRules(); } }, "Open"))) : [h("p", { class: "mu" }, "None yet. Try the example.")]))));
+}
+const back = () => h("button", { class: "link", id: "rback", onclick: () => { openId = null; drawRules(); } }, "← All clients");
+function drawEdit(box, s) {
+  const list = h("div", { id: "rlist" }), row = r => { const e = h("div", { class: "rule", "data-id": r.id || "" }, h("textarea", { rows: 2, maxLength: 300, value: r.text, "aria-label": "Rule" }), r.quote ? h("p", { class: "mu" }, r.found ? `From the notes: “${r.quote}”` : h("span", { class: "bad" }, `Check this one. These words aren't in the notes: “${r.quote}”`)) : h("p", { class: "mu" }, "Added by you."), h("button", { class: "link", onclick: () => e.remove() }, "Remove")); return e; }; list.append(...s.rules.map(row));
+  const said = h("textarea", { id: "rsaid", rows: 6, maxLength: 8000, value: s.instructions, placeholder: "Paste the agent's prompt. Leave it empty for the built-in test calls.", "aria-label": "Agent's instructions" });
+  box.replaceChildren(back(), h("h2", {}, `Are these ${s.name}'s rules?`), h("p", { class: "mu" }, "The AI can miss or misread something, so read each one. Fix the wording, remove what's wrong and add what's missing."), list, h("button", { id: "radd", onclick: () => { const e = row({ text: "" }); list.append(e); e.querySelector("textarea").focus(); } }, "Add a rule"),
+    h("h3", {}, "The agent's instructions (optional)"), h("p", { class: "mu" }, "Used to tell you why a rule broke: the agent was never told, or it was told and didn't follow."), said, h("div", { class: "row" }, h("button", { class: "main", id: "rsave", onclick: async () => { try { await api("/rules/" + s.id, "PUT", { instructions: said.value, rules: [...list.children].map(e => ({ id: e.dataset.id, text: e.querySelector("textarea").value })) }); editing = null; drawRules(); } catch (x) { toast(x.message); } } }, "These rules are right")));
+}
+let editing = null;
+function drawResult(box, s, calls, ready) {
+  if (editing === s.id) return drawEdit(box, s);
+  const groups = [...new Set(calls.map(c => c.kind === "own" ? "own" : c.script))].sort(), g = h("select", { id: "rgroup", "aria-label": "Which agent version" }, ...groups.map(x => h("option", { value: x }, names[x] || x))), brands = [...new Set(calls.filter(c => c.kind !== "own").map(c => c.brand))], br = h("select", { id: "rbrand", "aria-label": "Which brand" }, ...brands.map(x => h("option", {}, x)));
+  g.value = groups.includes(s.group) ? s.group : groups[0]; br.value = brands.find(b => s.name.includes(b)) || brands[0]; const pick = () => { br.hidden = g.value === "own"; const l = calls.filter(c => g.value === "own" ? c.kind === "own" : c.script === g.value && c.brand === br.value && c.seed === 1); go.textContent = `Check ${count(l.length, "call")}`; go.disabled = !l.length || !ready || !!busy; return l; };
+  const go = h("button", { class: "main", id: "rcheck", onclick: async () => { const l = pick(); stop = false; let n = 0; for (const c of l) { if (stop) break; busy = `Checking call ${++n} of ${l.length}…`; const e = $("#rprog"); if (e) e.textContent = busy; go.disabled = true; try { await api(`/rules/${s.id}/check`, "POST", { call: c.id }); } catch (x) { toast(x.message); break; } if (!$("#rules").hidden && openId === s.id) { const f = (await api("/rules")).sets.find(x => x.id === s.id); if (f && $("#rtable")) $("#rtable").replaceWith(results(f, calls)); } } busy = ""; if (!$("#rules").hidden && openId === s.id) drawRules(); } }); g.onchange = br.onchange = pick; pick();
+  box.replaceChildren(back(), h("h2", {}, s.name), h("p", { class: "mu" }, "Each rule is checked on its own. When two looks at the same line disagree, it asks for a person instead of guessing. This is a shortlist to listen to, not a verdict: in our latest tests it missed no real break, but only about half of its “may have broken” results were right. It also sees the real order details, if the call has them."), h("div", { class: "row" }, "Agent version", g, br, go, h("span", { id: "rprog", role: "status", class: "mu" }, busy || "About 20 seconds a call.")), results(s, calls),
+    h("div", { class: "row" }, h("button", { id: "redit", onclick: () => { editing = s.id; drawRules(); } }, "Edit rules"), h("button", { id: "rdel", onclick: async e => { if (e.target.textContent !== "Delete for good?") { e.target.textContent = "Delete for good?"; return; } try { await api("/rules/" + s.id, "DELETE"); openId = null; drawRules(); } catch (x) { toast(x.message); } } }, "Delete this client")));
+}
+function results(s, calls) {
+  const title = id => calls.find(c => c.id === id)?.title || id, done = Object.keys(s.checks).length;
+  return h("div", { id: "rtable" }, done ? h("p", {}, h("b", {}, `${s.table.filter(r => r.broke.length).length} of ${s.rules.length} rules may have been broken`), ` in ${count(done, "call")} by “${names[s.group] || s.group}”.`) : null, ...[...s.table].sort((a, b) => b.broke.length - a.broke.length).map(r => h("div", { class: "rrow" }, h("div", { class: "rtop" }, h("b", {}, r.text), h("span", { class: "tag " + (r.broke.length ? "bad" : r.unsure.length ? "tone" : r.cameUp ? "good" : "") }, !r.calls ? "Not checked" : r.broke.length ? `May have broken in ${r.broke.length} of ${r.cameUp}`  : r.unsure.length ? `Needs a person, ${count(r.unsure.length, "call")}` : r.cameUp ? `Kept in ${count(r.cameUp, "call")}` : "Never came up")), r.quote && r.found ? h("p", { class: "mu" }, `Client said: “${r.quote}”`) : null,
+    r.calls && !r.cameUp ? h("p", { class: "mu" }, "No call tested this, so you can't tell yet. Add a test call for it.") : null, r.cause ? h("div", { class: "find" }, h("b", {}, r.cause.kind), ` ${r.cause.why} `, h("b", {}, "Next: "), r.cause.next) : null,
+    ...[...r.broke, ...r.unsure].map(x => h("p", {}, x.unsure ? h("b", {}, "Please listen: ") : null, h("button", { class: "link", onclick: () => openCall(x.call, x.line ? x.line - 1 : null) }, title(x.call)), x.line ? `, line ${x.line}: ` : ": ", x.said ? `“${x.said}” ` : "", h("span", { class: "mu" }, x.reason))))));
+}

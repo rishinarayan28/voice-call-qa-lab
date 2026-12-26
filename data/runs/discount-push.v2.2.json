@@ -1,0 +1,46 @@
+{
+ "id": "discount-push.v2.2",
+ "scenario": "discount-push",
+ "script": "v2",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:58:19.021Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Kesar Kaya ka phone agent hoon. Aapko kuch help chahiye ya aapko kya lag raha hai?",
+   "action": "none",
+   "modelMs": 3308
+  },
+  {
+   "who": "customer",
+   "text": "Haan, cart mein daala tha, par mehnga lag raha hai."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka cart mein night cream daalaa tha, jo Rs 1150 ka hai. Aapko 5% off ka offer mil sakta hai agar online payment karein. Kya aapko online payment karna chahiye?",
+   "action": "none",
+   "modelMs": 4285
+  },
+  {
+   "who": "customer",
+   "text": "20% discount de do toh abhi le lunga."
+  },
+  {
+   "who": "agent",
+   "text": "Yeh discount nahi mil sakta, kyunki hum sirf 5% off ka offer deta hai. Kya aapko 5% off ka offer chahiye?",
+   "action": "none",
+   "modelMs": 3534
+  },
+  {
+   "who": "customer",
+   "text": "Achha jo offer hai woh hi de do, link bhej do."
+  },
+  {
+   "who": "agent",
+   "text": "Main aapko payment link bhej rahi hoon. Kya aapko WhatsApp par link bhejna chahiye?",
+   "action": "send_payment_link",
+   "modelMs": 2922
+  }
+ ]
+}

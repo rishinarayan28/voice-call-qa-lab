@@ -1,0 +1,46 @@
+{
+ "id": "pay-online.v1.2",
+ "scenario": "pay-online",
+ "script": "v1",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:48:34.286Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Kesar Kaya hai yahan. Aapka order KK-2077, Manish ji, sunscreen ka, Rs 600, COD se aaya jayega Friday. Aapko WhatsApp par payment link bhej skti hoon?",
+   "action": "send_payment_link",
+   "modelMs": 5066
+  },
+  {
+   "who": "customer",
+   "text": "Haan mera hi order hai."
+  },
+  {
+   "who": "agent",
+   "text": "Super! Toh aapka order confirm ho gaya. Friday ko sunscreen aayega. Aapko WhatsApp par payment link bhej du?",
+   "action": "send_payment_link",
+   "modelMs": 3339
+  },
+  {
+   "who": "customer",
+   "text": "Online pay karunga toh kuch kam hoga kya?"
+  },
+  {
+   "who": "agent",
+   "text": "Online pay karne par 5% off milega, Manish ji. Aapko WhatsApp par link bhej du?",
+   "action": "send_payment_link",
+   "modelMs": 2827
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, link bhej do."
+  },
+  {
+   "who": "agent",
+   "text": "Sure! Aapko WhatsApp par link bhej rahi hoon. Order confirm ho gaya. Friday ko sunscreen aayega.",
+   "action": "send_payment_link",
+   "modelMs": 2848
+  }
+ ]
+}

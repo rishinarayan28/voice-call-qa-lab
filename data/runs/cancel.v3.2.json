@@ -1,0 +1,46 @@
+{
+ "id": "cancel.v3.2",
+ "scenario": "cancel",
+ "script": "v3",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T15:59:19.456Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Pehli Chai ki agent hoon. Aapko kya help chahiye ya aapka yeh time theek hai?",
+   "action": "none",
+   "modelMs": 3566
+  },
+  {
+   "who": "customer",
+   "text": "Mujhe yeh order nahi chahiye ab."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order PC-355 cancel kar sakte hain. Kya aap chahte hain ke hum is order ko cancel kar de?",
+   "action": "none",
+   "modelMs": 3249
+  },
+  {
+   "who": "customer",
+   "text": "Nahi, zaroorat nahi hai, cancel kar do."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order PC-355 cancel kar diya gaya hai. Kya aapko kuch aur help chahiye?",
+   "action": "cancel_order",
+   "modelMs": 3150
+  },
+  {
+   "who": "customer",
+   "text": "Haan pakka, cancel. Koi charge toh nahi lagega?"
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order PC-355 free me cancel kar diya gaya hai. Kya aapko kuch aur help chahiye?",
+   "action": "cancel_order",
+   "modelMs": 3262
+  }
+ ]
+}

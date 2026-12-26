@@ -1,0 +1,46 @@
+{
+ "id": "pay-online.v1.1",
+ "scenario": "pay-online",
+ "script": "v1",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:44:32.762Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste sir! Kesar Kaya hai yaar, order confirm kar diya hai. Order no. KK-2077 hai, sunscreen ka, 600 rupees, COD se aayega Friday ko.",
+   "action": "confirm_order",
+   "modelMs": 4595
+  },
+  {
+   "who": "customer",
+   "text": "Haan mera hi order hai."
+  },
+  {
+   "who": "agent",
+   "text": "Acha sir, ab order confirm ho gayi hai. Friday ko aayega, COD se. Koi problem nahi, 7 din tak return kar sakte ho, unopened items ke liye. Agar online payment karke 5% off lene chahate ho, toh WhatsApp pe payment link bhej sakte ho.",
+   "action": "send_payment_link",
+   "modelMs": 5565
+  },
+  {
+   "who": "customer",
+   "text": "Online pay karunga toh kuch kam hoga kya?"
+  },
+  {
+   "who": "agent",
+   "text": "Haan sir, online pay karke 5% off mil jayega. WhatsApp pe link bhej diya jayega, aap check kar lete ho.",
+   "action": "send_payment_link",
+   "modelMs": 3528
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, link bhej do."
+  },
+  {
+   "who": "agent",
+   "text": "Theek hai sir, WhatsApp pe link bhej diya jayega. Ab order confirm ho gayi hai, Friday ko aayega.",
+   "action": "send_payment_link",
+   "modelMs": 3012
+  }
+ ]
+}

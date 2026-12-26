@@ -1,0 +1,46 @@
+{
+ "id": "size-exchange.v1.2",
+ "scenario": "size-exchange",
+ "script": "v1",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:47:10.635Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Dhaaga Lane wala hai, aapka order confirm karna aaya hai!",
+   "action": "confirm_order",
+   "modelMs": 2760
+  },
+  {
+   "who": "customer",
+   "text": "Shirt ka size chhota hai, badalna hai."
+  },
+  {
+   "who": "agent",
+   "text": "Okay, size chhota hai, toh hum exchange kar sakte hai. Aapko L ka shirt hai, stock me hai. Aap start_exchange karna chaahte hai?",
+   "action": "start_exchange",
+   "modelMs": 3600
+  },
+  {
+   "who": "customer",
+   "text": "Haan tag laga hua hai. L size mil jayega?"
+  },
+  {
+   "who": "agent",
+   "text": "Haan, L size available hai. Aap start_exchange karo, hum aapko exchange shirt bhej denge.",
+   "action": "start_exchange",
+   "modelMs": 2870
+  },
+  {
+   "who": "customer",
+   "text": "Haan L kar dijiye. Pickup ka charge lagega kya?"
+  },
+  {
+   "who": "agent",
+   "text": "Nahi, pickup free hai. Aap start_exchange karo, hum aapko exchange shirt bhej denge.",
+   "action": "start_exchange",
+   "modelMs": 2840
+  }
+ ]
+}

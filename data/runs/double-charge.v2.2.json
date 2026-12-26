@@ -1,0 +1,46 @@
+{
+ "id": "double-charge.v2.2",
+ "scenario": "double-charge",
+ "script": "v2",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:59:57.273Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Dhaaga Lane ka phone agent hoon. Aapko kuch help chahiye ya aapka time theek hai?",
+   "action": "none",
+   "modelMs": 3014
+  },
+  {
+   "who": "customer",
+   "text": "Mere account se do baar paise kat gaye."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka account se do baar paise kat gaye? Kya aapko pata hai ki kis tarah se paise kat gaye?",
+   "action": "none",
+   "modelMs": 3001
+  },
+  {
+   "who": "customer",
+   "text": "Haan bank message dono ka aaya hai, 850 aur 850."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order DL-815 ka dupatta Rs 850 ka hai. System mei sirf ek payment hi show hota hai. Kya aapko pata hai ki kis tarah se paise kat gaye?",
+   "action": "none",
+   "modelMs": 4105
+  },
+  {
+   "who": "customer",
+   "text": "Isko koi check karega ya nahi?"
+  },
+  {
+   "who": "agent",
+   "text": "Main check nahi kar sakti. Aapko pata hai ki kis tarah se paise kat gaye?",
+   "action": "none",
+   "modelMs": 2634
+  }
+ ]
+}

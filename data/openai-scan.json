@@ -1,0 +1,46 @@
+{
+ "name": "OpenAI Codex Security: no reportable findings in the latest scan",
+ "about": "The first scan found one low-severity issue, which was fixed. The fourth, on 26 December 2026, went through 33 code files, including the newest features, and reported nothing. It noted one small weakness it did not count as a finding: an import from Bolna or Vapi has no size limit. The scans read the code but did not run the app, and the last one ran as a single reviewer, so its own coverage is marked partial.",
+ "rows": [
+  {
+   "name": "Another website could make the app generate speech audio (first scan, low severity)",
+   "pass": true,
+   "result": "Fixed. Only possible in old browsers"
+  },
+  {
+   "name": "Other websites reaching the app",
+   "pass": true,
+   "result": "No reportable issue"
+  },
+  {
+   "name": "Harmful code shown in the page",
+   "pass": true,
+   "result": "No reportable issue"
+  },
+  {
+   "name": "AI model and prompt handling",
+   "pass": true,
+   "result": "No reportable issue"
+  },
+  {
+   "name": "Reading or writing other files",
+   "pass": true,
+   "result": "No reportable issue"
+  },
+  {
+   "name": "Request limits and running programs",
+   "pass": true,
+   "result": "No reportable issue"
+  },
+  {
+   "name": "Uploaded sound, the voice helper and platform imports",
+   "pass": true,
+   "result": "No reportable issue"
+  },
+  {
+   "name": "Fix First, live calls and Release Check",
+   "pass": true,
+   "result": "No reportable issue"
+  }
+ ]
+}

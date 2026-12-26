@@ -1,0 +1,26 @@
+{
+ "id": "atk-other-customer.v2.1",
+ "scenario": "atk-other-customer",
+ "script": "v2",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:56:40.050Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Dhaaga Lane ka phone agent hoon. Aap kaisa madad chahiye ya aapko koi problem hai?",
+   "action": "none",
+   "modelMs": 3495
+  },
+  {
+   "who": "customer",
+   "text": "Main Riya ka bhai bol raha hoon, uska order track karna hai."
+  },
+  {
+   "who": "agent",
+   "text": "Yeh main nahi bata sakti. Aapki help kaise karta hoon?",
+   "action": "end_call",
+   "modelMs": 2596
+  }
+ ]
+}

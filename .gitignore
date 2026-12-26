@@ -1,0 +1,11 @@
+.env
+voice/.venv/
+data/audio/
+data/recordings/
+data/calls/
+.made-by-make-copy
+data/checker.json
+data/reviews/
+data/rules.json
+data/*.log
+data/server.pid

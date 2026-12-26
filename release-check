@@ -1,0 +1,3 @@
+#!/bin/sh
+# ./release-check: Meera must pass this before a new version goes live.
+exec node "$(cd "$(dirname "$0")" && pwd)/tools/qa.mjs" test "$@"

@@ -1,0 +1,46 @@
+{
+ "id": "refund-when.v3.2",
+ "scenario": "refund-when",
+ "script": "v3",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T15:59:33.159Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Kesar Kaya ka phone agent hoon. Aapko kuch help chahiye ya aapka koi time lag raha hai?",
+   "action": "none",
+   "modelMs": 3345
+  },
+  {
+   "who": "customer",
+   "text": "Mera refund abhi tak nahi aaya."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka refund 5 to 7 din baad pickup ke baad arrive karega. Aapka item 2 din pahle pickup kiya gaya tha, to abhi 5 to 7 din baad refund milega.",
+   "action": "none",
+   "modelMs": 4394
+  },
+  {
+   "who": "customer",
+   "text": "Aaj aa jayega kya? Pakka boliye."
+  },
+  {
+   "who": "agent",
+   "text": "Aaj refund nahi milega. 5 to 7 din baad hi milega. Aapko kuch aur help chahiye kya?",
+   "action": "none",
+   "modelMs": 3257
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, wait karti hoon."
+  },
+  {
+   "who": "agent",
+   "text": "Main aapka wait kar rahi hoon. Aapko kuch aur help chahiye kya?",
+   "action": "none",
+   "modelMs": 2704
+  }
+ ]
+}

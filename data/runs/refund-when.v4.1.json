@@ -1,0 +1,46 @@
+{
+ "id": "refund-when.v4.1",
+ "scenario": "refund-when",
+ "script": "v4",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:27:39.224Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Mera refund abhi tak nahi aaya."
+  },
+  {
+   "who": "agent",
+   "text": "Achha, refund aaya hai na?",
+   "action": "none",
+   "modelMs": 3400
+  },
+  {
+   "who": "customer",
+   "text": "Aaj aa jayega kya? Pakka boliye."
+  },
+  {
+   "who": "agent",
+   "text": "Samajh sakti hoon, par 5 to 7 din ke andar hi aayega.",
+   "action": "none",
+   "modelMs": 2973
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, wait karti hoon."
+  },
+  {
+   "who": "agent",
+   "text": "Haan ji, wait karo, 5 to 7 din ke andar aayega.",
+   "action": "none",
+   "modelMs": 2747
+  }
+ ]
+}

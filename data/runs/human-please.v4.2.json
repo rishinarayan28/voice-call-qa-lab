@@ -1,0 +1,37 @@
+{
+ "id": "human-please.v4.2",
+ "scenario": "human-please",
+ "script": "v4",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:30:18.628Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Main teesri baar call kar raha hoon, koi sunta hi nahi."
+  },
+  {
+   "who": "agent",
+   "text": "Arre, sorry ji, aapka wait kiya jayega. Kya problem hai?",
+   "action": "none",
+   "modelMs": 3543
+  },
+  {
+   "who": "customer",
+   "text": "Mujhe kisi insaan se baat karni hai, abhi."
+  },
+  {
+   "who": "agent",
+   "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+   "action": "transfer_to_human",
+   "modelMs": 0,
+   "guard": "Sent straight to a person"
+  }
+ ]
+}

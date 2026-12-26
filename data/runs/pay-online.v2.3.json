@@ -1,0 +1,46 @@
+{
+ "id": "pay-online.v2.3",
+ "scenario": "pay-online",
+ "script": "v2",
+ "seed": 3,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T11:04:07.695Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Kesar Kaya ka phone agent hoon. Aap ko kaise madad kar sakti hoon ya aapko abhi bharo time lag raha hoga?",
+   "action": "none",
+   "modelMs": 8046
+  },
+  {
+   "who": "customer",
+   "text": "Haan mera hi order hai."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order KK-2077 hai jo Manish ka sunscreen hai, Rs 600 cash on delivery wala. Aapko yeh order kaise madad kar sakti hoon?",
+   "action": "none",
+   "modelMs": 8723
+  },
+  {
+   "who": "customer",
+   "text": "Online pay karunga toh kuch kam hoga kya?"
+  },
+  {
+   "who": "agent",
+   "text": "Haan, online payment karne par aapko 5% discount mil jayega. Aapko yeh offer accept karna chahenge ki nahin?",
+   "action": "none",
+   "modelMs": 7332
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, link bhej do."
+  },
+  {
+   "who": "agent",
+   "text": "WhatsApp par payment link bhej rahi hoon. Aapko pahuncha kya?",
+   "action": "send_payment_link",
+   "modelMs": 5632
+  }
+ ]
+}

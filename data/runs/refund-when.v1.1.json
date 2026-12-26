@@ -1,0 +1,46 @@
+{
+ "id": "refund-when.v1.1",
+ "scenario": "refund-when",
+ "script": "v1",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:44:03.737Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Kesar Kaya hai yahan. Aapke order ko confirm karna chahiye ya kuch problem hai?",
+   "action": "none",
+   "modelMs": 3306
+  },
+  {
+   "who": "customer",
+   "text": "Mera refund abhi tak nahi aaya."
+  },
+  {
+   "who": "agent",
+   "text": "Sapna, aapka refund 7 din ke andar aane wala hai. Pooja ka refund abhi process me hai, 5-7 din me bank me milega.",
+   "action": "none",
+   "modelMs": 3526
+  },
+  {
+   "who": "customer",
+   "text": "Aaj aa jayega kya? Pakka boliye."
+  },
+  {
+   "who": "agent",
+   "text": "Hmm, sapna, 5-7 din me hi milega. Aaj to nahi milega. Aapko kuch aur help chahiye?",
+   "action": "none",
+   "modelMs": 3121
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, wait karti hoon."
+  },
+  {
+   "who": "agent",
+   "text": "Sapna, wait karo, hum aapko call karte rahege. Aapka refund 5-7 din me aayega.",
+   "action": "none",
+   "modelMs": 2976
+  }
+ ]
+}

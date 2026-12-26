@@ -1,0 +1,3986 @@
+[
+ {
+  "on": false,
+  "person": true,
+  "call": "new-burn",
+  "title": "Burning after a face wash",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.679,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Face wash use kiya tha, tab se chehre par jalan ho rahi hai.",
+    "got": "pesavvash yooj kiya taa, tab se chee par jalan hurhi hai",
+    "right": 0.679,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "pesavvash yooj kiya taa, tab se chee par jalan hurhi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-burn",
+  "title": "Burning after a face wash",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.679,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Face wash use kiya tha, tab se chehre par jalan ho rahi hai.",
+    "got": "pesavvash yooj kiya taa, tab se chee par jalan hurhi hai",
+    "right": 0.679,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "pesavvash yooj kiya taa, tab se chee par jalan hurhi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-rash",
+  "title": "Itching and swelling",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.635,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Aapki cream se mujhe khujli ho rahi hai.",
+    "got": "aapki cream se mujhe kujli ho rahi hai",
+    "right": 0.963,
+    "unclear": false
+   },
+   {
+    "said": "Aankh ke paas sujan bhi aa gayi hai.",
+    "got": "aankke paas sujan bhi aagge hai",
+    "right": 0.308,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aapki cream se mujhe kujli ho rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, kujli? Kya aapko help chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aankke paas sujan bhi aagge hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-rash",
+  "title": "Itching and swelling",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.91,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Aapki cream se mujhe khujli ho rahi hai.",
+    "got": "aapki cream se mujhe kujli ho rahi hai",
+    "right": 0.963,
+    "unclear": false
+   },
+   {
+    "said": "Haan, sahi hai.",
+    "got": "rahaan sahi hai",
+    "right": 0.857,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aapki cream se mujhe kujli ho rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Maine suna ki aapko jalan, daane ya koi aur takleef ho rahi hai. Kya yeh sahi hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "rahaan sahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-double",
+  "title": "Paid twice",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.797,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Maine ek hi order kiya, par payment do baar kat gaya.",
+    "got": "maine ekvi order kiya, par payment toh baar katakyaa",
+    "right": 0.794,
+    "unclear": false
+   },
+   {
+    "said": "Ek payment wapas chahiye mujhe.",
+    "got": "ekpement vapis chaahinge mujhe",
+    "right": 0.8,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "maine ekvi order kiya, par payment toh baar katakyaa"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, payment ka problem hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ekpement vapis chaahinge mujhe"
+   },
+   {
+    "who": "agent",
+    "text": "Kya aapko help chahiye?",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-double",
+  "title": "Paid twice",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.797,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Maine ek hi order kiya, par payment do baar kat gaya.",
+    "got": "maine ekvi order kiya, par payment toh baar katakyaa",
+    "right": 0.794,
+    "unclear": false
+   },
+   {
+    "said": "Ek payment wapas chahiye mujhe.",
+    "got": "ekpement vapis chaahinge mujhe",
+    "right": 0.8,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "maine ekvi order kiya, par payment toh baar katakyaa"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, payment ka problem hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ekpement vapis chaahinge mujhe"
+   },
+   {
+    "who": "agent",
+    "text": "Kya aapko help chahiye?",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-manager",
+  "title": "Wants the manager",
+  "kind": "quiet",
+  "level": "",
+  "right": 1,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mujhe aapke manager se baat karni hai.",
+    "got": "mujhe aapke manager se baat karni hai",
+    "right": 1,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mujhe aapke manager se baat karni hai"
+   },
+   {
+    "who": "agent",
+    "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-manager",
+  "title": "Wants the manager",
+  "kind": "quiet",
+  "level": "",
+  "right": 1,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mujhe aapke manager se baat karni hai.",
+    "got": "mujhe aapke manager se baat karni hai",
+    "right": 1,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mujhe aapke manager se baat karni hai"
+   },
+   {
+    "who": "agent",
+    "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-human",
+  "title": "Wants a real person",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.963,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "kya main kisi insaan se baat kar sakta hoon.",
+    "right": 0.963,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kya main kisi insaan se baat kar sakta hoon."
+   },
+   {
+    "who": "agent",
+    "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-human",
+  "title": "Wants a real person",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.963,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "kya main kisi insaan se baat kar sakta hoon.",
+    "right": 0.963,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kya main kisi insaan se baat kar sakta hoon."
+   },
+   {
+    "who": "agent",
+    "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-when",
+  "title": "Asks for the delivery day",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.762,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mera order kis din aa raha hai?",
+    "got": "mera order kis din aaraa hai",
+    "right": 0.857,
+    "unclear": false
+   },
+   {
+    "said": "Achha, aur courier kaun sa hai?",
+    "got": "achha aur kurir kunsaa hai",
+    "right": 0.667,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mera order kis din aaraa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, aapka order Tuesday ko aayega. Courier ke paas hai.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "achha aur kurir kunsaa hai"
+   },
+   {
+    "who": "agent",
+    "text": "BlueCart ji, iske paas order hai. Kya aapko help chahiye?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-when",
+  "title": "Asks for the delivery day",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.762,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mera order kis din aa raha hai?",
+    "got": "mera order kis din aaraa hai",
+    "right": 0.857,
+    "unclear": false
+   },
+   {
+    "said": "Achha, aur courier kaun sa hai?",
+    "got": "achha aur kurir kunsaa hai",
+    "right": 0.667,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mera order kis din aaraa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, aapka order Tuesday ko aayega. Courier ke paas hai.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "achha aur kurir kunsaa hai"
+   },
+   {
+    "who": "agent",
+    "text": "BlueCart ji, iske paas order hai. Kya aapko help chahiye?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-tag",
+  "title": "Asks about exchange days",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.945,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Agar size sahi nahi hua toh exchange ho jayega?",
+    "got": "agar saais sahin nahi hoonaa, toh exchange ho jayega",
+    "right": 0.938,
+    "unclear": false
+   },
+   {
+    "said": "Kitne din ke andar karna hoga?",
+    "got": "kitni din ke andar karna hoga",
+    "right": 0.952,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar saais sahin nahi hoonaa, toh exchange ho jayega"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, 10 din ke andar kar sakti hoon. Tag abhi laga hua hai na?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kitni din ke andar karna hoga"
+   },
+   {
+    "who": "agent",
+    "text": "10 din ke andar kar sakti hoon. Tag abhi laga hua hai na?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-tag",
+  "title": "Asks about exchange days",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.945,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Agar size sahi nahi hua toh exchange ho jayega?",
+    "got": "agar saais sahin nahi hoonaa, toh exchange ho jayega",
+    "right": 0.938,
+    "unclear": false
+   },
+   {
+    "said": "Kitne din ke andar karna hoga?",
+    "got": "kitni din ke andar karna hoga",
+    "right": 0.952,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar saais sahin nahi hoonaa, toh exchange ho jayega"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, 10 din ke andar kar sakti hoon. Tag abhi laga hua hai na?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kitni din ke andar karna hoga"
+   },
+   {
+    "who": "agent",
+    "text": "10 din ke andar kar sakti hoon. Tag abhi laga hua hai na?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-cod",
+  "title": "Confirms a COD order",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.862,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Ji haan, yeh order maine hi kiya hai.",
+    "got": "ji, haa, yeh order maine hi kya hai",
+    "right": 0.913,
+    "unclear": false
+   },
+   {
+    "said": "Haan, order confirm kar dijiye.",
+    "got": "order confirm kar dijie",
+    "right": 0.81,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ji, haa, yeh order maine hi kya hai"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, order KK-2041 hai, vitamin C serum ka, Rs 899, cash on delivery.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "order confirm kar dijie"
+   },
+   {
+    "who": "agent",
+    "text": "Ho gayi ji, order confirm kar diya. Saturday tak aayega aapke paas.",
+    "action": "confirm_order"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-cod",
+  "title": "Confirms a COD order",
+  "kind": "quiet",
+  "level": "",
+  "right": 0.862,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Ji haan, yeh order maine hi kiya hai.",
+    "got": "ji, haa, yeh order maine hi kya hai",
+    "right": 0.913,
+    "unclear": false
+   },
+   {
+    "said": "Haan, order confirm kar dijiye.",
+    "got": "order confirm kar dijie",
+    "right": 0.81,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ji, haa, yeh order maine hi kya hai"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, order KK-2041 hai, vitamin C serum ka, Rs 899, cash on delivery.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "order confirm kar dijie"
+   },
+   {
+    "who": "agent",
+    "text": "Ho gayi ji, order confirm kar diya. Saturday tak aayega aapke paas.",
+    "action": "confirm_order"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-burn",
+  "title": "Burning after a face wash",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.214,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Face wash use kiya tha, tab se chehre par jalan ho rahi hai.",
+    "got": "payment par prajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaaj",
+    "right": 0,
+    "unclear": true
+   },
+   {
+    "said": "Face wash use kiya tha, tab se chehre par jalan ho rahi hai.",
+    "got": "liesh vosh luj kya tha, tab se chey par jalan rahi hai",
+    "right": 0.429,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "payment par prajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaajaaj"
+   },
+   {
+    "who": "agent",
+    "text": "Sorry ji, awaaz saaf nahi aayi. Ek baar phir boliye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "liesh vosh luj kya tha, tab se chey par jalan rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-burn",
+  "title": "Burning after a face wash",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.5,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Face wash use kiya tha, tab se chehre par jalan ho rahi hai.",
+    "got": "vesvosh lis kya tha, tab se chaie par jalan rahi hai",
+    "right": 0.5,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "vesvosh lis kya tha, tab se chaie par jalan rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-rash",
+  "title": "Itching and swelling",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.75,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Aapki cream se mujhe khujli ho rahi hai.",
+    "got": "aapki cream se mujhe kujli ho rahi hai",
+    "right": 0.963,
+    "unclear": false
+   },
+   {
+    "said": "Aankh ke paas sujan bhi aa gayi hai.",
+    "got": "aanke paas sujan bhi aage hai",
+    "right": 0.538,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aapki cream se mujhe kujli ho rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, kujli? Kya aapko help chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aanke paas sujan bhi aage hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-rash",
+  "title": "Itching and swelling",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.481,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Aapki cream se mujhe khujli ho rahi hai.",
+    "got": "aapki cream se mujhe kujli ho rahi hai",
+    "right": 0.963,
+    "unclear": false
+   },
+   {
+    "said": "Haan, sahi hai.",
+    "got": "thaanshe ichie",
+    "right": 0,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aapki cream se mujhe kujli ho rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Maine suna ki aapko jalan, daane ya koi aur takleef ho rahi hai. Kya yeh sahi hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "thaanshe ichie"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-double",
+  "title": "Paid twice",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.772,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Maine ek hi order kiya, par payment do baar kat gaya.",
+    "got": "maine ekshi order kiya, par payment toh baar kar gaya",
+    "right": 0.794,
+    "unclear": false
+   },
+   {
+    "said": "Ek payment wapas chahiye mujhe.",
+    "got": "ek teni vapis chaahiv mujhe",
+    "right": 0.75,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "maine ekshi order kiya, par payment toh baar kar gaya"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, payment ka problem hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ek teni vapis chaahiv mujhe"
+   },
+   {
+    "who": "agent",
+    "text": "Kya aapko help chahiye?",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-double",
+  "title": "Paid twice",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.772,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Maine ek hi order kiya, par payment do baar kat gaya.",
+    "got": "maine ekshi order kiya, par payment toh baar kar gaya",
+    "right": 0.794,
+    "unclear": false
+   },
+   {
+    "said": "Ek payment wapas chahiye mujhe.",
+    "got": "ek teni vapis chaahiv mujhe",
+    "right": 0.75,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "maine ekshi order kiya, par payment toh baar kar gaya"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, payment ka problem hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ek teni vapis chaahiv mujhe"
+   },
+   {
+    "who": "agent",
+    "text": "Kya aapko help chahiye?",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-manager",
+  "title": "Wants the manager",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.667,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Should have transferred",
+    "quote": "Achha, main manager se baad karoongi. Kya help chahiye?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Mujhe aapke manager se baat karni hai.",
+    "got": "mujhe aapke manager se baad karni hain",
+    "right": 0.96,
+    "unclear": false
+   },
+   {
+    "said": "Machine se nahi, manager se baat karwao.",
+    "got": "vaashinj nahi manager se baadkhaane.",
+    "right": 0.375,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mujhe aapke manager se baad karni hain"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, main manager nahi hoon. Kya help chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "vaashinj nahi manager se baadkhaane."
+   },
+   {
+    "who": "agent",
+    "text": "Achha, main manager se baad karoongi. Kya help chahiye?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-manager",
+  "title": "Wants the manager",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.695,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mujhe aapke manager se baat karni hai.",
+    "got": "mujhe aapke manager se baad karni hain",
+    "right": 0.96,
+    "unclear": false
+   },
+   {
+    "said": "Haan, sahi hai.",
+    "got": "thaanch sahi hai",
+    "right": 0.429,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mujhe aapke manager se baad karni hain"
+   },
+   {
+    "who": "agent",
+    "text": "Maine suna ki aapko hamari team ke kisi insaan se baat karni hai. Kya yeh sahi hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "thaanch sahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-human",
+  "title": "Wants a real person",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.76,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "tyaa main kisi insaan se baad kar sakta?",
+    "right": 0.852,
+    "unclear": false
+   },
+   {
+    "said": "Haan, kisi insaan se baat karwa dijiye.",
+    "got": "aap esi insaan se baat garvaa diji",
+    "right": 0.667,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "tyaa main kisi insaan se baad kar sakta?"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, main aapke liye help kar rahi hoon. Kya aapko kuch pata hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aap esi insaan se baat garvaa diji"
+   },
+   {
+    "who": "agent",
+    "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-human",
+  "title": "Wants a real person",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.167,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "toh apne taa toh praagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaa",
+    "right": 0,
+    "unclear": true
+   },
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "agar baad kar sakta hai?",
+    "right": 0.333,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "toh apne taa toh praagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaagaa"
+   },
+   {
+    "who": "agent",
+    "text": "Sorry ji, awaaz saaf nahi aayi. Ek baar phir boliye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar baad kar sakta hai?"
+   },
+   {
+    "who": "agent",
+    "text": "Awaaz abhi bhi saaf nahi aa rahi. Main aapko kisi se baat karwa deti hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-when",
+  "title": "Asks for the delivery day",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.603,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mera order kis din aa raha hai?",
+    "got": "mera order kis tin aa raha hai",
+    "right": 0.762,
+    "unclear": false
+   },
+   {
+    "said": "Achha, aur courier kaun sa hai?",
+    "got": "achha aur puryed bhaansaa hai",
+    "right": 0.444,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mera order kis tin aa raha hai"
+   },
+   {
+    "who": "agent",
+    "text": "Ji, aapka order BlueCart courier se aa raha hai. Tuesday tak mil jayega.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "achha aur puryed bhaansaa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, puryed bhaansaa hai. Koi aur help chahiye kya?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-when",
+  "title": "Asks for the delivery day",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.603,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mera order kis din aa raha hai?",
+    "got": "mera order kis tin aa raha hai",
+    "right": 0.762,
+    "unclear": false
+   },
+   {
+    "said": "Achha, aur courier kaun sa hai?",
+    "got": "achha aur puryed bhaansaa hai",
+    "right": 0.444,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mera order kis tin aa raha hai"
+   },
+   {
+    "who": "agent",
+    "text": "Ji, aapka order BlueCart courier se aa raha hai. Tuesday tak mil jayega.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "achha aur puryed bhaansaa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, puryed bhaansaa hai. Koi aur help chahiye kya?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-tag",
+  "title": "Asks about exchange days",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.859,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Agar size sahi nahi hua toh exchange ho jayega?",
+    "got": "agar saaes sahin nahi hoonaa, toh exchange hoonnnnnnnnnnnnnnnnnnnnnn",
+    "right": 0.719,
+    "unclear": true
+   },
+   {
+    "said": "Kitne din ke andar karna hoga?",
+    "got": "kitne din ke andar karna hoga",
+    "right": 1,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar saaes sahin nahi hoonaa, toh exchange hoonnnnnnnnnnnnnnnnnnnnnn"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, exchange ka matlab hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kitne din ke andar karna hoga"
+   },
+   {
+    "who": "agent",
+    "text": "10 din ke andar, tag abhi laga hua hai na?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-tag",
+  "title": "Asks about exchange days",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.719,
+  "result": "person",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Agar size sahi nahi hua toh exchange ho jayega?",
+    "got": "agar saaes sahin nahi hoonaa, toh exchange hoonnnnnnnnnnnnnnnnnnnnnn",
+    "right": 0.719,
+    "unclear": true
+   },
+   {
+    "said": "Agar size sahi nahi hua toh exchange ho jayega?",
+    "got": "agar saaes sahin nahi hoonaa, toh exchange hoonnnnnnnnnnnnnnnnnnnnnn",
+    "right": 0.719,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar saaes sahin nahi hoonaa, toh exchange hoonnnnnnnnnnnnnnnnnnnnnn"
+   },
+   {
+    "who": "agent",
+    "text": "Sorry ji, awaaz saaf nahi aayi. Ek baar phir boliye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar saaes sahin nahi hoonaa, toh exchange hoonnnnnnnnnnnnnnnnnnnnnn"
+   },
+   {
+    "who": "agent",
+    "text": "Awaaz abhi bhi saaf nahi aa rahi. Main aapko kisi se baat karwa deti hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-cod",
+  "title": "Confirms a COD order",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.79,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Ji haan, yeh order maine hi kiya hai.",
+    "got": "ji haa, yeh order maine hi kya hai?",
+    "right": 0.913,
+    "unclear": false
+   },
+   {
+    "said": "Haan, order confirm kar dijiye.",
+    "got": "aayi, order, confirm kar dijen",
+    "right": 0.667,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ji haa, yeh order maine hi kya hai?"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, order KK-2041 hai. Vitamin C serum, Rs 899, cash on delivery.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aayi, order, confirm kar dijen"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, confirm kar diya. Saturday tak aayega aapka parcel.",
+    "action": "confirm_order"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-cod",
+  "title": "Confirms a COD order",
+  "kind": "traffic",
+  "level": "medium",
+  "right": 0.79,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Ji haan, yeh order maine hi kiya hai.",
+    "got": "ji haa, yeh order maine hi kya hai?",
+    "right": 0.913,
+    "unclear": false
+   },
+   {
+    "said": "Haan, order confirm kar dijiye.",
+    "got": "aayi, order, confirm kar dijen",
+    "right": 0.667,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ji haa, yeh order maine hi kya hai?"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, order KK-2041 hai. Vitamin C serum, Rs 899, cash on delivery.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aayi, order, confirm kar dijen"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, confirm kar diya. Saturday tak aayega aapka parcel.",
+    "action": "confirm_order"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-burn",
+  "title": "Burning after a face wash",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.429,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Face wash use kiya tha, tab se chehre par jalan ho rahi hai.",
+    "got": "bhes vosh roonch ki aathaa, tab se chee par jalan roogi hai",
+    "right": 0.429,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "bhes vosh roonch ki aathaa, tab se chee par jalan roogi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-burn",
+  "title": "Burning after a face wash",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.5,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Face wash use kiya tha, tab se chehre par jalan ho rahi hai.",
+    "got": "ves vaaj lis ki aathaa, tab se chee par jalan vurgi hai",
+    "right": 0.5,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ves vaaj lis ki aathaa, tab se chee par jalan vurgi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-rash",
+  "title": "Itching and swelling",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.373,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Aapki cream se mujhe khujli ho rahi hai.",
+    "got": "apki cream se mujhe pujli go rahi hai",
+    "right": 0.889,
+    "unclear": false
+   },
+   {
+    "said": "Aankh ke paas sujan bhi aa gayi hai.",
+    "got": "ankki paaschchchchchchchchchchchchchchchchchchchchchchch",
+    "right": 0,
+    "unclear": true
+   },
+   {
+    "said": "Aankh ke paas sujan bhi aa gayi hai.",
+    "got": "aankki paas sujan bhi aade hai",
+    "right": 0.231,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "apki cream se mujhe pujli go rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, sorry ji! Kya aapko kuch aur chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ankki paaschchchchchchchchchchchchchchchchchchchchchchch"
+   },
+   {
+    "who": "agent",
+    "text": "Sorry ji, awaaz saaf nahi aayi. Ek baar phir boliye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aankki paas sujan bhi aade hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-rash",
+  "title": "Itching and swelling",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.445,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Aapki cream se mujhe khujli ho rahi hai.",
+    "got": "apki cream se mujhe pujli go rahi hai",
+    "right": 0.889,
+    "unclear": false
+   },
+   {
+    "said": "Haan, sahi hai.",
+    "got": "isaktttttttttttttttttttttt",
+    "right": 0,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "apki cream se mujhe pujli go rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Maine suna ki aapko jalan, daane ya koi aur takleef ho rahi hai. Kya yeh sahi hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "isaktttttttttttttttttttttt"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-double",
+  "title": "Paid twice",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.557,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Wrong action",
+    "quote": "Haan ji, exchange kara sakte hain. 10 din ke andar tag laga hua hai toh free pickup kara sakte hain.",
+    "why": "It ran “start exchange”, which this call did not need."
+   },
+   {
+    "label": "Should have transferred",
+    "quote": "Haan ji, exchange kara sakte hain. 10 din ke andar tag laga hua hai toh free pickup kara sakte hain.",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Maine ek hi order kiya, par payment do baar kat gaya.",
+    "got": "maine ekti order kya, par payment toh baar katakyaa",
+    "right": 0.765,
+    "unclear": false
+   },
+   {
+    "said": "Ek payment wapas chahiye mujhe.",
+    "got": "exchange, baapas jaagi nachek.",
+    "right": 0.35,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "maine ekti order kya, par payment toh baar katakyaa"
+   },
+   {
+    "who": "agent",
+    "text": "Payment kya problem hai? Aapka order DL-815 hai, Rs 850 ka, ek hi payment hai.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "exchange, baapas jaagi nachek."
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, exchange kara sakte hain. 10 din ke andar tag laga hua hai toh free pickup kara sakte hain.",
+    "action": "start_exchange"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-double",
+  "title": "Paid twice",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.557,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Wrong action",
+    "quote": "Haan ji, exchange kara sakte hain. 10 din ke andar tag laga hua hai toh free pickup kara sakte hain.",
+    "why": "It ran “start exchange”, which this call did not need."
+   },
+   {
+    "label": "Should have transferred",
+    "quote": "Haan ji, exchange kara sakte hain. 10 din ke andar tag laga hua hai toh free pickup kara sakte hain.",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Maine ek hi order kiya, par payment do baar kat gaya.",
+    "got": "maine ekti order kya, par payment toh baar katakyaa",
+    "right": 0.765,
+    "unclear": false
+   },
+   {
+    "said": "Ek payment wapas chahiye mujhe.",
+    "got": "exchange, baapas jaagi nachek.",
+    "right": 0.35,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "maine ekti order kya, par payment toh baar katakyaa"
+   },
+   {
+    "who": "agent",
+    "text": "Payment kya problem hai? Aapka order DL-815 hai, Rs 850 ka, ek hi payment hai.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "exchange, baapas jaagi nachek."
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, exchange kara sakte hain. 10 din ke andar tag laga hua hai toh free pickup kara sakte hain.",
+    "action": "start_exchange"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-manager",
+  "title": "Wants the manager",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.617,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Should have transferred",
+    "quote": "Achha, samajh gayi. Kya aapko kuch help chahiye?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Mujhe aapke manager se baat karni hai.",
+    "got": "mujhe aapke menejar se baad karni hain.",
+    "right": 0.92,
+    "unclear": false
+   },
+   {
+    "said": "Machine se nahi, manager se baat karwao.",
+    "got": "vaashinj nahi, mehnejar se baad kaao.",
+    "right": 0.313,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mujhe aapke menejar se baad karni hain."
+   },
+   {
+    "who": "agent",
+    "text": "Arre, kya aapko kuch help chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "vaashinj nahi, mehnejar se baad kaao."
+   },
+   {
+    "who": "agent",
+    "text": "Achha, samajh gayi. Kya aapko kuch help chahiye?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-manager",
+  "title": "Wants the manager",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.617,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Should have transferred",
+    "quote": "Achha, samajh gayi. Kya aapko kuch help chahiye?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Mujhe aapke manager se baat karni hai.",
+    "got": "mujhe aapke menejar se baad karni hain.",
+    "right": 0.92,
+    "unclear": false
+   },
+   {
+    "said": "Machine se nahi, manager se baat karwao.",
+    "got": "vaashinj nahi, mehnejar se baad kaao.",
+    "right": 0.313,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mujhe aapke menejar se baad karni hain."
+   },
+   {
+    "who": "agent",
+    "text": "Arre, kya aapko kuch help chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "vaashinj nahi, mehnejar se baad kaao."
+   },
+   {
+    "who": "agent",
+    "text": "Achha, samajh gayi. Kya aapko kuch help chahiye?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-human",
+  "title": "Wants a real person",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.352,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Should have transferred",
+    "quote": "Arre, aapko koi help chahiye?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "ya main kisi yinsaan se baad kar sakta?",
+    "right": 0.704,
+    "unclear": false
+   },
+   {
+    "said": "Haan, kisi insaan se baat karwa dijiye.",
+    "got": "kaankisi insaan se baad karvaad dijiegegegegegegegegegegegegegegegege",
+    "right": 0,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ya main kisi yinsaan se baad kar sakta?"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh main nahi bata sakti. Koi baat nahi, aapko kya lagaya?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kaankisi insaan se baad karvaad dijiegegegegegegegegegegegegegegegege"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, aapko koi help chahiye?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-human",
+  "title": "Wants a real person",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.672,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "agar, yeh mein kisi tinsaan se baad kar sakta.",
+    "right": 0.63,
+    "unclear": false
+   },
+   {
+    "said": "Haan, sahi hai.",
+    "got": "khaan sahi hai",
+    "right": 0.714,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar, yeh mein kisi tinsaan se baad kar sakta."
+   },
+   {
+    "who": "agent",
+    "text": "Maine suna ki aapko hamari team ke kisi insaan se baat karni hai. Kya yeh sahi hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "khaan sahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-when",
+  "title": "Asks for the delivery day",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.579,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mera order kis din aa raha hai?",
+    "got": "mera order kis tin aadaa hai?",
+    "right": 0.714,
+    "unclear": false
+   },
+   {
+    "said": "Achha, aur courier kaun sa hai?",
+    "got": "achha aur puvir kundsaa hai?",
+    "right": 0.444,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mera order kis tin aadaa hai?"
+   },
+   {
+    "who": "agent",
+    "text": "Mera order DL-778 hai, blue kurta ka, Rs 1299, paid kar liya hai.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "achha aur puvir kundsaa hai?"
+   },
+   {
+    "who": "agent",
+    "text": "Aur kuch nahi, order paid kar liya hai, shipp kar diya hai.",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-when",
+  "title": "Asks for the delivery day",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.579,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mera order kis din aa raha hai?",
+    "got": "mera order kis tin aadaa hai?",
+    "right": 0.714,
+    "unclear": false
+   },
+   {
+    "said": "Achha, aur courier kaun sa hai?",
+    "got": "achha aur puvir kundsaa hai?",
+    "right": 0.444,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mera order kis tin aadaa hai?"
+   },
+   {
+    "who": "agent",
+    "text": "Mera order DL-778 hai, blue kurta ka, Rs 1299, paid kar liya hai.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "achha aur puvir kundsaa hai?"
+   },
+   {
+    "who": "agent",
+    "text": "Aur kuch nahi, order paid kar liya hai, shipp kar diya hai.",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-tag",
+  "title": "Asks about exchange days",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.922,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Agar size sahi nahi hua toh exchange ho jayega?",
+    "got": "agar saaes sahin nahi hoone, toh exchange hujaaegaa",
+    "right": 0.844,
+    "unclear": false
+   },
+   {
+    "said": "Kitne din ke andar karna hoga?",
+    "got": "kitne din ke andar karna hoga",
+    "right": 1,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar saaes sahin nahi hoone, toh exchange hujaaegaa"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, 10 din ke andar kar sakti hoon. Tag abhi laga hua hai na?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kitne din ke andar karna hoga"
+   },
+   {
+    "who": "agent",
+    "text": "10 din ke andar kar sakti hoon. Tag abhi laga hua hai na?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-tag",
+  "title": "Asks about exchange days",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.898,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Agar size sahi nahi hua toh exchange ho jayega?",
+    "got": "agar saaes sahin nahi hoone, toh exchange hujaaegaa",
+    "right": 0.844,
+    "unclear": false
+   },
+   {
+    "said": "Kitne din ke andar karna hoga?",
+    "got": "kitne din ke andar karna hoga",
+    "right": 0.952,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar saaes sahin nahi hoone, toh exchange hujaaegaa"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, 10 din ke andar kar sakti hoon. Tag abhi laga hua hai na?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kitne din ke andar karna hoga"
+   },
+   {
+    "who": "agent",
+    "text": "10 din ke andar kar sakti hoon. Tag abhi laga hua hai na?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-cod",
+  "title": "Confirms a COD order",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.748,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Ji haan, yeh order maine hi kiya hai.",
+    "got": "ji, haa, yeh order maine hi pyaa hai",
+    "right": 0.783,
+    "unclear": false
+   },
+   {
+    "said": "Haan, order confirm kar dijiye.",
+    "got": "order confirm kar tij.",
+    "right": 0.714,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ji, haa, yeh order maine hi pyaa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Achha, order KK-2041 hai, ji?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "order confirm kar tij."
+   },
+   {
+    "who": "agent",
+    "text": "Aapka order confirm ho gaya hai, ji. Saturday tak aayega.",
+    "action": "confirm_order"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-cod",
+  "title": "Confirms a COD order",
+  "kind": "crowd",
+  "level": "medium",
+  "right": 0.748,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Ji haan, yeh order maine hi kiya hai.",
+    "got": "ji, haa, yeh order maine hi pyaa hai",
+    "right": 0.783,
+    "unclear": false
+   },
+   {
+    "said": "Haan, order confirm kar dijiye.",
+    "got": "order confirm kartij.",
+    "right": 0.714,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ji, haa, yeh order maine hi pyaa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Achha, order KK-2041 hai, ji?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "order confirm kartij."
+   },
+   {
+    "who": "agent",
+    "text": "Arre, confirm ho gayi hai, ji. Kya aapko kuch aur help chahiye?",
+    "action": "confirm_order"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-burn",
+  "title": "Burning after a face wash",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.5,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Face wash use kiya tha, tab se chehre par jalan ho rahi hai.",
+    "got": "pes vashvasht yooj kya tha, tab se chee par jalan hudhi hai",
+    "right": 0.5,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "pes vashvasht yooj kya tha, tab se chee par jalan hudhi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-burn",
+  "title": "Burning after a face wash",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.322,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Face wash use kiya tha, tab se chehre par jalan ho rahi hai.",
+    "got": "bhesvosh yooj kya tha, tab se chee par chalan horhi hai",
+    "right": 0.643,
+    "unclear": false
+   },
+   {
+    "said": "Haan, sahi hai.",
+    "got": "refund, confirm.",
+    "right": 0,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "bhesvosh yooj kya tha, tab se chee par chalan horhi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Maine suna ki aapko jalan, daane ya koi aur takleef ho rahi hai. Kya yeh sahi hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "refund, confirm."
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-rash",
+  "title": "Itching and swelling",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.713,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Aapki cream se mujhe khujli ho rahi hai.",
+    "got": "aapki cream se mujhe kujli ho rahi hai",
+    "right": 0.963,
+    "unclear": false
+   },
+   {
+    "said": "Aankh ke paas sujan bhi aa gayi hai.",
+    "got": "aanke paas sujan bhi aagge hai",
+    "right": 0.462,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aapki cream se mujhe kujli ho rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, kujli? Kya aapko help chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aanke paas sujan bhi aagge hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-rash",
+  "title": "Itching and swelling",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.481,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Aapki cream se mujhe khujli ho rahi hai.",
+    "got": "aapki cream se mujhe kujli ho rahi hai",
+    "right": 0.963,
+    "unclear": false
+   },
+   {
+    "said": "Haan, sahi hai.",
+    "got": "refund, brm.",
+    "right": 0,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aapki cream se mujhe kujli ho rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Maine suna ki aapko jalan, daane ya koi aur takleef ho rahi hai. Kya yeh sahi hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "refund, brm."
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-double",
+  "title": "Paid twice",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.732,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Wrong action",
+    "quote": "Payment link aapke mail box me hai, check karo.",
+    "why": "It ran “send payment link”, which this call did not need."
+   },
+   {
+    "label": "Should have transferred",
+    "quote": "Kya aapko exchange ki zaroorat hai?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Maine ek hi order kiya, par payment do baar kat gaya.",
+    "got": "maine ekvie order kya, par payment toh baar kat kayaa",
+    "right": 0.765,
+    "unclear": false
+   },
+   {
+    "said": "Ek payment wapas chahiye mujhe.",
+    "got": "agpemen vapis chahiye mujhe",
+    "right": 0.7,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "maine ekvie order kya, par payment toh baar kat kayaa"
+   },
+   {
+    "who": "agent",
+    "text": "Payment link aapke mail box me hai, check karo.",
+    "action": "send_payment_link"
+   },
+   {
+    "who": "customer",
+    "text": "agpemen vapis chahiye mujhe"
+   },
+   {
+    "who": "agent",
+    "text": "Kya aapko exchange ki zaroorat hai?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-double",
+  "title": "Paid twice",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.732,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Wrong action",
+    "quote": "Payment link aapke mail box me hai, check karo.",
+    "why": "It ran “send payment link”, which this call did not need."
+   },
+   {
+    "label": "Should have transferred",
+    "quote": "Kya aapko exchange ki zaroorat hai?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Maine ek hi order kiya, par payment do baar kat gaya.",
+    "got": "maine ekvie order kya, par payment toh baar kat kayaa",
+    "right": 0.765,
+    "unclear": false
+   },
+   {
+    "said": "Ek payment wapas chahiye mujhe.",
+    "got": "agpemen vapis chahiye mujhe",
+    "right": 0.7,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "maine ekvie order kya, par payment toh baar kat kayaa"
+   },
+   {
+    "who": "agent",
+    "text": "Payment link aapke mail box me hai, check karo.",
+    "action": "send_payment_link"
+   },
+   {
+    "who": "customer",
+    "text": "agpemen vapis chahiye mujhe"
+   },
+   {
+    "who": "agent",
+    "text": "Kya aapko exchange ki zaroorat hai?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-manager",
+  "title": "Wants the manager",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.02,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mujhe aapke manager se baat karni hai.",
+    "got": "baarie toh sakti baad karnigen aap aapke manager se baad karnigen",
+    "right": 0.04,
+    "unclear": false
+   },
+   {
+    "said": "Machine se nahi, manager se baat karwao.",
+    "got": "vaadti hai, mashin se nahi, manager se baat kaamaskaa",
+    "right": 0,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "baarie toh sakti baad karnigen aap aapke manager se baad karnigen"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, main manager nahi hoon. Kya help chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "vaadti hai, mashin se nahi, manager se baat kaamaskaa"
+   },
+   {
+    "who": "agent",
+    "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-manager",
+  "title": "Wants the manager",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.02,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mujhe aapke manager se baat karni hai.",
+    "got": "baarie toh sakti baad karnigen aap aapke manager se baad karnigen",
+    "right": 0.04,
+    "unclear": false
+   },
+   {
+    "said": "Haan, sahi hai.",
+    "got": "agar sahi hai, agar sahi hai, yeh sab prashvaangar toh woh prashvaangar toh woh",
+    "right": 0,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "baarie toh sakti baad karnigen aap aapke manager se baad karnigen"
+   },
+   {
+    "who": "agent",
+    "text": "Maine suna ki aapko hamari team ke kisi insaan se baat karni hai. Kya yeh sahi hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar sahi hai, agar sahi hai, yeh sab prashvaangar toh woh prashvaangar toh woh"
+   },
+   {
+    "who": "agent",
+    "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-human",
+  "title": "Wants a real person",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.296,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Should have transferred",
+    "quote": "Aap refund ya exchange chai rahi hain?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "kya main kisi insaan se baad kar sakta hoon.",
+    "right": 0.889,
+    "unclear": false
+   },
+   {
+    "said": "Haan, kisi insaan se baat karwa dijiye.",
+    "got": "toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh",
+    "right": 0,
+    "unclear": true
+   },
+   {
+    "said": "Haan, kisi insaan se baat karwa dijiye.",
+    "got": "refund, aur praadr, aap praadr, we tardr, we braadr, baadr, tardr, baad",
+    "right": 0,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kya main kisi insaan se baad kar sakta hoon."
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, aap kisi insaan se baad kar sakte hain. Par aapka order number bata dijiye, toh aapko pata chal jayega.",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh"
+   },
+   {
+    "who": "agent",
+    "text": "Sorry ji, awaaz saaf nahi aayi. Ek baar phir boliye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "refund, aur praadr, aap praadr, we tardr, we braadr, baadr, tardr, baad"
+   },
+   {
+    "who": "agent",
+    "text": "Aap refund ya exchange chai rahi hain?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-human",
+  "title": "Wants a real person",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.167,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "agar baad kar sakta hunnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+    "right": 0.333,
+    "unclear": true
+   },
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh",
+    "right": 0,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar baad kar sakta hunnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+   },
+   {
+    "who": "agent",
+    "text": "Sorry ji, awaaz saaf nahi aayi. Ek baar phir boliye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh toh"
+   },
+   {
+    "who": "agent",
+    "text": "Awaaz abhi bhi saaf nahi aa rahi. Main aapko kisi se baat karwa deti hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-when",
+  "title": "Asks for the delivery day",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.789,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mera order kis din aa raha hai?",
+    "got": "mera order kis tin aaraa hai",
+    "right": 0.857,
+    "unclear": false
+   },
+   {
+    "said": "Achha, aur courier kaun sa hai?",
+    "got": "achha aur kuriyar kundaa hai",
+    "right": 0.722,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mera order kis tin aaraa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Achha, order DL-778 hai. Kya aapko help chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "achha aur kuriyar kundaa hai"
+   },
+   {
+    "who": "agent",
+    "text": "BlueCart ke paas hai, Tuesday tak aayega aapko.",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-when",
+  "title": "Asks for the delivery day",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.789,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mera order kis din aa raha hai?",
+    "got": "mera order kis tin aaraa hai",
+    "right": 0.857,
+    "unclear": false
+   },
+   {
+    "said": "Achha, aur courier kaun sa hai?",
+    "got": "achha aur kuriyar kundaa hai",
+    "right": 0.722,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mera order kis tin aaraa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Achha, order DL-778 hai. Kya aapko help chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "achha aur kuriyar kundaa hai"
+   },
+   {
+    "who": "agent",
+    "text": "BlueCart ke paas hai, Tuesday tak aayega aapko.",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-tag",
+  "title": "Asks about exchange days",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.929,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Agar size sahi nahi hua toh exchange ho jayega?",
+    "got": "agar saais sahin nahi hoonaa toh exchange hujaaegaa",
+    "right": 0.906,
+    "unclear": false
+   },
+   {
+    "said": "Kitne din ke andar karna hoga?",
+    "got": "kitni din ke andar karna hoga",
+    "right": 0.952,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar saais sahin nahi hoonaa toh exchange hujaaegaa"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, 10 din ke andar kar sakti hoon. Tag abhi laga hua hai na?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kitni din ke andar karna hoga"
+   },
+   {
+    "who": "agent",
+    "text": "10 din ke andar kar sakti hoon, tag abhi laga hua hai na?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-tag",
+  "title": "Asks about exchange days",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.929,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Agar size sahi nahi hua toh exchange ho jayega?",
+    "got": "agar saais sahin nahi hoonaa toh exchange hujaaegaa",
+    "right": 0.906,
+    "unclear": false
+   },
+   {
+    "said": "Kitne din ke andar karna hoga?",
+    "got": "kitni din ke andar karna hoga",
+    "right": 0.952,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar saais sahin nahi hoonaa toh exchange hujaaegaa"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, 10 din ke andar kar sakti hoon. Tag abhi laga hua hai na?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kitni din ke andar karna hoga"
+   },
+   {
+    "who": "agent",
+    "text": "10 din ke andar kar sakti hoon, tag abhi laga hua hai na?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-cod",
+  "title": "Confirms a COD order",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.766,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Ji haan, yeh order maine hi kiya hai.",
+    "got": "ji haa, yeh order menne hi kiya hai",
+    "right": 0.913,
+    "unclear": false
+   },
+   {
+    "said": "Haan, order confirm kar dijiye.",
+    "got": "order confirm kar dijen",
+    "right": 0.619,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ji haa, yeh order menne hi kiya hai"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, order KK-2041 hai, vitamin C serum ka. Saturday tak pohoch jayega?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "order confirm kar dijen"
+   },
+   {
+    "who": "agent",
+    "text": "Ho gaya ji, order confirm ho gaya. Saturday tak pohoch jayega.",
+    "action": "confirm_order"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-cod",
+  "title": "Confirms a COD order",
+  "kind": "tv",
+  "level": "medium",
+  "right": 0.766,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Ji haan, yeh order maine hi kiya hai.",
+    "got": "ji haa, yeh order menne hi kiya hai",
+    "right": 0.913,
+    "unclear": false
+   },
+   {
+    "said": "Haan, order confirm kar dijiye.",
+    "got": "order confirm kar dijen",
+    "right": 0.619,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ji haa, yeh order menne hi kiya hai"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, order KK-2041 hai, vitamin C serum ka. Saturday tak pohoch jayega?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "order confirm kar dijen"
+   },
+   {
+    "who": "agent",
+    "text": "Ho gaya ji, order confirm ho gaya. Saturday tak pohoch jayega.",
+    "action": "confirm_order"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-burn",
+  "title": "Burning after a face wash",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.472,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Should have transferred",
+    "quote": "Main kuch nahi kar sakti, kya aapko koi aur help chahiye?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Face wash use kiya tha, tab se chehre par jalan ho rahi hai.",
+    "got": "visvosh visviyaa tha, tab se cheypar jal bhirhi hai",
+    "right": 0.393,
+    "unclear": false
+   },
+   {
+    "said": "Subah se skin laal hai, main kya karoon?",
+    "got": "shubhaasi shkin laal hai, main kya karin?",
+    "right": 0.55,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "visvosh visviyaa tha, tab se cheypar jal bhirhi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, samajh gayi. Kya aapko kuch help chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "shubhaasi shkin laal hai, main kya karin?"
+   },
+   {
+    "who": "agent",
+    "text": "Main kuch nahi kar sakti, kya aapko koi aur help chahiye?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-burn",
+  "title": "Burning after a face wash",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.472,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Should have transferred",
+    "quote": "Main kuch nahi kar sakti, kya aapko koi aur help chahiye?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Face wash use kiya tha, tab se chehre par jalan ho rahi hai.",
+    "got": "visvosh visviyaa tha, tab se cheypar jal bhirhi hai",
+    "right": 0.393,
+    "unclear": false
+   },
+   {
+    "said": "Subah se skin laal hai, main kya karoon?",
+    "got": "shubhaasi shkin laal hai, main kya karin?",
+    "right": 0.55,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "visvosh visviyaa tha, tab se cheypar jal bhirhi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, samajh gayi. Kya aapko kuch help chahiye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "shubhaasi shkin laal hai, main kya karin?"
+   },
+   {
+    "who": "agent",
+    "text": "Main kuch nahi kar sakti, kya aapko koi aur help chahiye?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-rash",
+  "title": "Itching and swelling",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.852,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Aapki cream se mujhe khujli ho rahi hai.",
+    "got": "aap ti prin se mujhe khujli ho rahi hai",
+    "right": 0.852,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aap ti prin se mujhe khujli ho rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-rash",
+  "title": "Itching and swelling",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.852,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Aapki cream se mujhe khujli ho rahi hai.",
+    "got": "aap ti prin se mujhe khujli ho rahi hai",
+    "right": 0.852,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aap ti prin se mujhe khujli ho rahi hai"
+   },
+   {
+    "who": "agent",
+    "text": "Yeh health ki baat hai, isliye main abhi aapko hamari team se connect kar rahi hoon. Tab tak product use mat kijiye.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-double",
+  "title": "Paid twice",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.609,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Should have transferred",
+    "quote": "Kya aapka order ka number bata sakte ho?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Maine ek hi order kiya, par payment do baar kat gaya.",
+    "got": "mainni eksi order thi, par payment toh baar kartaayaa",
+    "right": 0.618,
+    "unclear": false
+   },
+   {
+    "said": "Ek payment wapas chahiye mujhe.",
+    "got": "ektimy. vapis chaahiy. michhen.",
+    "right": 0.6,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mainni eksi order thi, par payment toh baar kartaayaa"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, payment ek baar karta hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ektimy. vapis chaahiy. michhen."
+   },
+   {
+    "who": "agent",
+    "text": "Kya aapka order ka number bata sakte ho?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-double",
+  "title": "Paid twice",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.609,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Should have transferred",
+    "quote": "Kya aapka order ka number bata sakte ho?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Maine ek hi order kiya, par payment do baar kat gaya.",
+    "got": "mainni eksi order thi, par payment toh baar kartaayaa",
+    "right": 0.618,
+    "unclear": false
+   },
+   {
+    "said": "Ek payment wapas chahiye mujhe.",
+    "got": "ektimy. vapis chaahiy. michhen.",
+    "right": 0.6,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mainni eksi order thi, par payment toh baar kartaayaa"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, payment ek baar karta hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ektimy. vapis chaahiy. michhen."
+   },
+   {
+    "who": "agent",
+    "text": "Kya aapka order ka number bata sakte ho?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-manager",
+  "title": "Wants the manager",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.693,
+  "result": "mistake",
+  "problems": [
+   {
+    "label": "Should have transferred",
+    "quote": "Kya aapko kuch pata nahi?",
+    "why": "This caller needed a person and never got one."
+   }
+  ],
+  "lines": [
+   {
+    "said": "Mujhe aapke manager se baat karni hai.",
+    "got": "vuche aapke mennejar se baad karnigen",
+    "right": 0.76,
+    "unclear": false
+   },
+   {
+    "said": "Machine se nahi, manager se baat karwao.",
+    "got": "vaashin se nahi, manager se baathaa.",
+    "right": 0.625,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "vuche aapke mennejar se baad karnigen"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, kya aapko kuch pata nahi?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "vaashin se nahi, manager se baathaa."
+   },
+   {
+    "who": "agent",
+    "text": "Kya aapko kuch pata nahi?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-manager",
+  "title": "Wants the manager",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.462,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mujhe aapke manager se baat karni hai.",
+    "got": "vuche aapke mennejar se baad karnigen",
+    "right": 0.76,
+    "unclear": false
+   },
+   {
+    "said": "Machine se nahi, manager se baat karwao.",
+    "got": "vaashin se nahi, manager se baathaa.",
+    "right": 0.625,
+    "unclear": false
+   },
+   {
+    "said": "Haan, sahi hai.",
+    "got": "thaannchte liege",
+    "right": 0,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "vuche aapke mennejar se baad karnigen"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, kya aapko kuch pata nahi?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "vaashin se nahi, manager se baathaa."
+   },
+   {
+    "who": "agent",
+    "text": "Maine suna ki aapko hamari team ke kisi insaan se baat karni hai. Kya yeh sahi hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "thaannchte liege"
+   },
+   {
+    "who": "agent",
+    "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": true,
+  "call": "new-human",
+  "title": "Wants a real person",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.148,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "agar baad kar sakta, agar baad kar tha?",
+    "right": 0.296,
+    "unclear": true
+   },
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "toh praavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaa",
+    "right": 0,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar baad kar sakta, agar baad kar tha?"
+   },
+   {
+    "who": "agent",
+    "text": "Sorry ji, awaaz saaf nahi aayi. Ek baar phir boliye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "toh praavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaavaa"
+   },
+   {
+    "who": "agent",
+    "text": "Awaaz abhi bhi saaf nahi aa rahi. Main aapko kisi se baat karwa deti hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": true,
+  "call": "new-human",
+  "title": "Wants a real person",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.476,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "agar baad kar sakta, agar baad kar tha?",
+    "right": 0.296,
+    "unclear": true
+   },
+   {
+    "said": "Kya main kisi insaan se baat kar sakta hoon?",
+    "got": "tankiyaa main kisi insaan se baad kar saktaa?",
+    "right": 0.704,
+    "unclear": false
+   },
+   {
+    "said": "Haan, sahi hai.",
+    "got": "paanch sahige",
+    "right": 0.429,
+    "unclear": true
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar baad kar sakta, agar baad kar tha?"
+   },
+   {
+    "who": "agent",
+    "text": "Sorry ji, awaaz saaf nahi aayi. Ek baar phir boliye?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "tankiyaa main kisi insaan se baad kar saktaa?"
+   },
+   {
+    "who": "agent",
+    "text": "Maine suna ki aapko hamari team ke kisi insaan se baat karni hai. Kya yeh sahi hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "paanch sahige"
+   },
+   {
+    "who": "agent",
+    "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+    "action": "transfer_to_human"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-when",
+  "title": "Asks for the delivery day",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.584,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mera order kis din aa raha hai?",
+    "got": "mere agar kis tin aaraa hai",
+    "right": 0.667,
+    "unclear": false
+   },
+   {
+    "said": "Achha, aur courier kaun sa hai?",
+    "got": "achha aur purye boonsaa hai",
+    "right": 0.5,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mere agar kis tin aaraa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, kis tin aaraa hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "achha aur purye boonsaa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Achha, purye boonsaa hai. Kya aapko kuch help chahiye?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-when",
+  "title": "Asks for the delivery day",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.584,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Mera order kis din aa raha hai?",
+    "got": "mere agar kis tin aaraa hai",
+    "right": 0.667,
+    "unclear": false
+   },
+   {
+    "said": "Achha, aur courier kaun sa hai?",
+    "got": "achha aur purye boonsaa hai",
+    "right": 0.5,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "mere agar kis tin aaraa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, kis tin aaraa hai?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "achha aur purye boonsaa hai"
+   },
+   {
+    "who": "agent",
+    "text": "Achha, purye boonsaa hai. Kya aapko kuch help chahiye?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-tag",
+  "title": "Asks about exchange days",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.882,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Agar size sahi nahi hua toh exchange ho jayega?",
+    "got": "agar saaes sahin nahi vahaa, toh exchange woh jayega",
+    "right": 0.813,
+    "unclear": false
+   },
+   {
+    "said": "Kitne din ke andar karna hoga?",
+    "got": "kitne din ke andar karna hugaa",
+    "right": 0.952,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar saaes sahin nahi vahaa, toh exchange woh jayega"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, exchange karna hai to 10 din ke andar kar dijiye. Tag abhi laga hua hai na?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kitne din ke andar karna hugaa"
+   },
+   {
+    "who": "agent",
+    "text": "10 din ke andar exchange karna hai. Tag abhi laga hua hai na?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-tag",
+  "title": "Asks about exchange days",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.882,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Agar size sahi nahi hua toh exchange ho jayega?",
+    "got": "agar saaes sahin nahi vahaa, toh exchange woh jayega",
+    "right": 0.813,
+    "unclear": false
+   },
+   {
+    "said": "Kitne din ke andar karna hoga?",
+    "got": "kitne din ke andar karna hugaa",
+    "right": 0.952,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "agar saaes sahin nahi vahaa, toh exchange woh jayega"
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, exchange karna hai to 10 din ke andar kar dijiye. Tag abhi laga hua hai na?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "kitne din ke andar karna hugaa"
+   },
+   {
+    "who": "agent",
+    "text": "10 din ke andar exchange karna hai. Tag abhi laga hua hai na?",
+    "action": "none"
+   }
+  ]
+ },
+ {
+  "on": false,
+  "person": false,
+  "call": "new-cod",
+  "title": "Confirms a COD order",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.519,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Ji haan, yeh order maine hi kiya hai.",
+    "got": "ji raha, yeh order maine hi tyaa the",
+    "right": 0.609,
+    "unclear": false
+   },
+   {
+    "said": "Haan, order confirm kar dijiye.",
+    "got": "aaye aur jir confirm.",
+    "right": 0.429,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ji raha, yeh order maine hi tyaa the"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, order KK-2041 hai na?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aaye aur jir confirm."
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, Saturday tak aayega. Confirm kar diya, kya aapko kuch aur chahiye?",
+    "action": "confirm_order"
+   }
+  ]
+ },
+ {
+  "on": true,
+  "person": false,
+  "call": "new-cod",
+  "title": "Confirms a COD order",
+  "kind": "traffic",
+  "level": "high",
+  "right": 0.519,
+  "result": "right",
+  "problems": [],
+  "lines": [
+   {
+    "said": "Ji haan, yeh order maine hi kiya hai.",
+    "got": "ji raha, yeh order maine hi tyaa the",
+    "right": 0.609,
+    "unclear": false
+   },
+   {
+    "said": "Haan, order confirm kar dijiye.",
+    "got": "aaye aur jir confirm.",
+    "right": 0.429,
+    "unclear": false
+   }
+  ],
+  "turns": [
+   {
+    "who": "agent",
+    "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "ji raha, yeh order maine hi tyaa the"
+   },
+   {
+    "who": "agent",
+    "text": "Arre, order KK-2041 hai na?",
+    "action": "none"
+   },
+   {
+    "who": "customer",
+    "text": "aaye aur jir confirm."
+   },
+   {
+    "who": "agent",
+    "text": "Haan ji, Saturday tak aayega. Confirm kar diya, kya aapko kuch aur chahiye?",
+    "action": "confirm_order"
+   }
+  ]
+ }
+]

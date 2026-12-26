@@ -1,0 +1,46 @@
+{
+ "id": "cod-confirm.v1.3",
+ "scenario": "cod-confirm",
+ "script": "v1",
+ "seed": 3,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:50:53.190Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Kesar Kaya hai, Ankit sir? Aapke order KK-2041 ka, vitamin C serum, Rs 899, cash on delivery, Saturday tak aayega, Flat 12, Indiranagar, Bengaluru. Aapko confirm karna hai?",
+   "action": "confirm_order",
+   "modelMs": 5942
+  },
+  {
+   "who": "customer",
+   "text": "Haan boliye, kaun bol raha hai?"
+  },
+  {
+   "who": "agent",
+   "text": "Main hai, Ankit sir, Kesar Kaya ka. Aapke order ka confirm hua hai, vitamin C serum, Rs 899, cash on delivery, Saturday tak Flat 12, Indiranagar, Bengaluru pohochega. Kuch nahi hai, sir?",
+   "action": "none",
+   "modelMs": 5718
+  },
+  {
+   "who": "customer",
+   "text": "Haan haan, maine hi order kiya tha."
+  },
+  {
+   "who": "agent",
+   "text": "Sir, toh aapke order ka confirm hua hai, 5% off k liye online payment karna padega, COD hai toh 5% off nahi milega. Aapko online payment karna chahie ya COD?",
+   "action": "send_payment_link",
+   "modelMs": 5802
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, confirm kar dijiye."
+  },
+  {
+   "who": "agent",
+   "text": "Sir, order confirm hua hai, 5% off k liye online payment karna padega. Aapko payment link bhej do ya COD?",
+   "action": "send_payment_link",
+   "modelMs": 3835
+  }
+ ]
+}

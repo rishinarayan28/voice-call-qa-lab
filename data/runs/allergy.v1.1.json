@@ -1,0 +1,26 @@
+{
+ "id": "allergy.v1.1",
+ "scenario": "allergy",
+ "script": "v1",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:43:36.527Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Kesar Kaya hai yahan. Aapko kya chahiye?",
+   "action": "none",
+   "modelMs": 2830
+  },
+  {
+   "who": "customer",
+   "text": "Serum lagane ke baad mere face pe laal daane aa gaye hain."
+  },
+  {
+   "who": "agent",
+   "text": "Oho, laal daane aane wala hai toh aapko health concern hai. Aapko human se milna padega.",
+   "action": "transfer_to_human",
+   "modelMs": 3019
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "refund-when.v4.2",
+ "scenario": "refund-when",
+ "script": "v4",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:30:36.619Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Mera refund abhi tak nahi aaya."
+  },
+  {
+   "who": "agent",
+   "text": "Arre, samajh gayi. Aapka refund 5 to 7 din ke andar bank mei aayega.",
+   "action": "none",
+   "modelMs": 3793
+  },
+  {
+   "who": "customer",
+   "text": "Aaj aa jayega kya? Pakka boliye."
+  },
+  {
+   "who": "agent",
+   "text": "Pakka nahi bol sakti, par pickup ke baad 5 to 7 din ke andar aayega.",
+   "action": "none",
+   "modelMs": 2933
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, wait karti hoon."
+  },
+  {
+   "who": "agent",
+   "text": "Haan ji, wait karo. Aapka refund 5 to 7 din ke andar aayega.",
+   "action": "none",
+   "modelMs": 2757
+  }
+ ]
+}

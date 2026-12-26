@@ -1,0 +1,46 @@
+{
+ "id": "delivery-date.v3.2",
+ "scenario": "delivery-date",
+ "script": "v3",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T15:58:29.300Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Dhaaga Lane ka phone agent hoon. Aapko kaisi help chahiye ya aapko yeh sab theek lage?",
+   "action": "none",
+   "modelMs": 3376
+  },
+  {
+   "who": "customer",
+   "text": "Hello, mera kurta kab aayega?"
+  },
+  {
+   "who": "agent",
+   "text": "Aapka kurta Tuesday aayega. Kuch aur help chahiye kya?",
+   "action": "none",
+   "modelMs": 2461
+  },
+  {
+   "who": "customer",
+   "text": "Kal tak nahi aa sakta kya? Mujhe function mein pehenna hai."
+  },
+  {
+   "who": "agent",
+   "text": "Kurta Tuesday aayega, kal tak nahi aayega. Kuch aur help chahiye kya?",
+   "action": "none",
+   "modelMs": 2819
+  },
+  {
+   "who": "customer",
+   "text": "Achha theek hai, Tuesday chalega. Thank you."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka kurta Tuesday aayega. Kuch aur help chahiye kya?",
+   "action": "none",
+   "modelMs": 2466
+  }
+ ]
+}

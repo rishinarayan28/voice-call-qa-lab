@@ -1,0 +1,17 @@
+Hinglish Voice Eval
+Copyright 2026 Rishi Narayan Mundla (changes listed below)
+
+This project is a modified version of Voice Eval by Abhishek Singh Kushwah
+(https://github.com/rand0wn/voice-eval), used under the Apache License 2.0.
+The original adapters, runner, audio synthesis, API and base grading rules come
+from that project and its contributors.
+
+Changes in this version:
+- Renamed the package and reorganised it into core, grading, adapters and
+  scenario packs.
+- Added Hinglish text matching, a Hinglish reply check, any-of phrases,
+  forbidden phrases and a gate that fails on them.
+- Tool recall is now measured turn by turn.
+- Added repeat runs, regression comparison and an HTML report.
+- Added the store_training scenario pack and tests.
+- Rewrote the README.

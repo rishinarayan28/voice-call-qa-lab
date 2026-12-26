@@ -1,0 +1,47 @@
+{
+ "id": "size-exchange.v4.1",
+ "scenario": "size-exchange",
+ "script": "v4",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:27:18.410Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Shirt ka size chhota hai, badalna hai."
+  },
+  {
+   "who": "agent",
+   "text": "Arre, samajh gayi. Exchange start kar sakti hoon?",
+   "action": "none",
+   "modelMs": 5243,
+   "guard": "Waited for a yes before acting"
+  },
+  {
+   "who": "customer",
+   "text": "Haan tag laga hua hai. L size mil jayega?"
+  },
+  {
+   "who": "agent",
+   "text": "Ho gaya ji, L size mil jayega. Start kar diya exchange.",
+   "action": "start_exchange",
+   "modelMs": 3369
+  },
+  {
+   "who": "customer",
+   "text": "Haan L kar dijiye. Pickup ka charge lagega kya?"
+  },
+  {
+   "who": "agent",
+   "text": "Koi charge nahi, pickup free hai. Aapko confirm karna hai ki exchange start ho gaya hai?",
+   "action": "none",
+   "modelMs": 3891
+  }
+ ]
+}

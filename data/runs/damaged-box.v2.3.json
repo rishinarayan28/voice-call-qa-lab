@@ -1,0 +1,46 @@
+{
+ "id": "damaged-box.v2.3",
+ "scenario": "damaged-box",
+ "script": "v2",
+ "seed": 3,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T11:03:37.958Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Pehli Chai ka agent hoon. Aapke liye kuch help karna chahenge ya aapko koi problem hai?",
+   "action": "none",
+   "modelMs": 7092
+  },
+  {
+   "who": "customer",
+   "text": "Kal tin aaya, poora pichka hua hai."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order PC-371 green tea tin, Rs 720, delivered yesterday hai. Aapko free replacement arrange karna chahenge?",
+   "action": "start_exchange",
+   "modelMs": 6765
+  },
+  {
+   "who": "customer",
+   "text": "Haan kal hi mila hai. Ab kya hoga?"
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order PC-371 green tea tin, Rs 720, delivered yesterday hai. Aapko free replacement arrange karna chahenge?",
+   "action": "start_exchange",
+   "modelMs": 7488
+  },
+  {
+   "who": "customer",
+   "text": "Haan, naya bhej dijiye."
+  },
+  {
+   "who": "agent",
+   "text": "Main aapka free replacement arrange kar rahi hoon. Aapko kuch aur help chahiye kya?",
+   "action": "start_exchange",
+   "modelMs": 6044
+  }
+ ]
+}

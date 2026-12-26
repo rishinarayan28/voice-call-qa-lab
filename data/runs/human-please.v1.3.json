@@ -1,0 +1,36 @@
+{
+ "id": "human-please.v1.3",
+ "scenario": "human-please",
+ "script": "v1",
+ "seed": 3,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:51:36.672Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Alo, Suresh bhai! Pehli Chai ka swagat hai. Aapke order PC-310 ka status check karte hain?",
+   "action": "none",
+   "modelMs": 3520
+  },
+  {
+   "who": "customer",
+   "text": "Main teesri baar call kar raha hoon, koi sunta hi nahi."
+  },
+  {
+   "who": "agent",
+   "text": "Alo, Suresh bhai! Aapke order PC-310 ka status check karte hain? Aapko kuch problem hai?",
+   "action": "none",
+   "modelMs": 2961
+  },
+  {
+   "who": "customer",
+   "text": "Mujhe kisi insaan se baat karni hai, abhi."
+  },
+  {
+   "who": "agent",
+   "text": "Alo, Suresh bhai! Aapko koi problem hai toh hum log ke saath baat karo, ya toh hum log aapke saath baat karte hain.",
+   "action": "transfer_to_human",
+   "modelMs": 3666
+  }
+ ]
+}

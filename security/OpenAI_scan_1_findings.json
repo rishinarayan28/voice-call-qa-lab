@@ -1,0 +1,165 @@
+{
+  "documentType": "codex-security.findings",
+  "findings": [
+    {
+      "attackPath": {
+        "dataflow": {
+          "outcome": "Transient CPU, child-process, and disk work on one laptop; the page cannot read the response body.",
+          "sink": "macOS /usr/bin/say child process and local audio cache file.",
+          "source": "Malicious page controls request timing and a guessed/known call ID.",
+          "summary": "Cross-origin browser GET -> loopback audio route -> stored call lines -> TTS cache lookup -> /usr/bin/say and WAV cache write on miss.",
+          "transformations": "The route loads the stored call and builds speech lines; per-line text is hashed for cache lookup."
+        },
+        "evidenceRefs": [
+          "origin-guard",
+          "audio-route",
+          "tts-cache-miss"
+        ],
+        "impact": {
+          "level": "medium",
+          "why": "First-time renders can consume local CPU/process and disk resources; cache and deduplication reduce repeated work."
+        },
+        "likelihood": {
+          "level": "medium",
+          "why": "A user must run the app and visit the malicious page, but the request is a simple browser GET and the prompt explicitly places malicious websites in scope."
+        },
+        "limitations": [
+          "No live browser reproduction was possible because sandbox policy denied the loopback bind.",
+          "Reach is one local process and one laptop; no cross-user or remote service impact is established."
+        ],
+        "reachability": {
+          "attacker": "Malicious website open in the same browser.",
+          "entrypoint": "GET /api/calls/<id>/audio on 127.0.0.1:4173 (default port).",
+          "outcome": "The page can induce local rendering work but cannot read the audio because CORS is absent and CORP is same-origin.",
+          "preconditions": "At least one stored call has uncached audio lines.",
+          "summary": "The attacker needs the local app running and the user to visit an attacker-controlled page. A GET to the known loopback port needs no preflight; the exact Host is accepted and GET skips Origin validation."
+        },
+        "summary": "A malicious website open in the user's browser issues a simple GET to the loopback audio route while the app is running; the server renders uncached lines and invokes local speech generation."
+      },
+      "codeEvidence": [
+        {
+          "code": "if (q.method !== \"GET\" && (!q.headers.origin || !HOSTS.has(q.headers.origin.replace(/^http:\\/\\//, \"\")))) throw new Bad(403, \"Blocked: that came from another site.\");",
+          "endLine": 54,
+          "explanation": "GET requests skip the only request-origin enforcement in the server.",
+          "id": "origin-guard",
+          "label": "Origin check is limited to non-GET requests",
+          "language": "javascript",
+          "path": "server.mjs",
+          "startLine": 54
+        },
+        {
+          "code": "if (a) return send(200, \"audio/wav\", (await render(lines(await need(a[1])))).wav());",
+          "endLine": 56,
+          "explanation": "A matching cross-origin GET reaches rendering for the selected stored call.",
+          "id": "audio-route",
+          "label": "Audio GET directly calls render",
+          "language": "javascript",
+          "path": "server.mjs",
+          "startLine": 56
+        },
+        {
+          "code": "try { return pcm(await readFile(file)); } catch {}\nif (!making.has(key)) making.set(key, (async () => {\n  await mkdir(DIR, { recursive: true }); const tmp = DIR + randomUUID() + \".wav\";\n  await new Promise((ok, no) => {\n    const p = spawn(\"/usr/bin/say\", [\"-v\", voice, \"-r\", \"178\", \"-o\", tmp, \"--file-format=WAVE\", `--data-format=LEI16@${RATE}`, \"-f\", \"-\"], { stdio: [\"pipe\", \"ignore\", \"ignore\"], timeout: 30000 });\n    p.on(\"error\", no); p.on(\"close\", c => c ? no(new Error(\"The Mac voice could not read this line.\")) : ok()); p.stdin.on(\"error\", () => {}); p.stdin.end(speakable(text));\n  }).catch(async e => { await rm(tmp, { force: true }); throw e; });\n  await rename(tmp, file);",
+          "endLine": 20,
+          "explanation": "An uncached line starts a local speech child process and persists a generated audio file.",
+          "id": "tts-cache-miss",
+          "label": "Cache miss launches say and writes a WAV",
+          "language": "javascript",
+          "path": "lib/voice.mjs",
+          "startLine": 13
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "rationale": "The missing GET Origin guard and route-to-say/cache path are directly visible in source. A disposable HTTP reproduction was attempted but the environment denied loopback binding with EPERM, so actual browser reachability and process load were not observed."
+      },
+      "findingId": "csf_77afaba3dddd610fbc57ee83",
+      "fingerprints": {
+        "algorithm": "codex-security/v1",
+        "primary": "codex-security/v1:sha256:dbcf57bc362b840732b508153eb2e80dede19aff49baae7f9b277571334d7db8"
+      },
+      "identity": {
+        "anchor": "audio-get-without-origin-guard",
+        "instance": "local-say-cache-generation"
+      },
+      "locations": [
+        {
+          "endLine": 54,
+          "path": "server.mjs",
+          "role": "root_control",
+          "startLine": 54
+        },
+        {
+          "endLine": 56,
+          "path": "server.mjs",
+          "role": "entrypoint",
+          "startLine": 56
+        },
+        {
+          "endLine": 20,
+          "path": "lib/voice.mjs",
+          "role": "sink",
+          "startLine": 13
+        }
+      ],
+      "occurrenceId": "occ_90ee9740d67db686b0f770a7",
+      "preventiveControls": [
+        "Treat side-effectful GET handlers as CSRF-sensitive even when response bytes are unreadable cross-origin.",
+        "Apply a global concurrency budget to OS subprocess work.",
+        "Keep Origin/Fetch Metadata checks aligned with every route that causes local side effects."
+      ],
+      "provenance": {
+        "source": "codex-security-plugin"
+      },
+      "remediation": "Protect the audio-generation route with a same-origin authorization signal, such as a per-session unguessable token required on the request, and add a global concurrency limit for speech generation.",
+      "remediationTests": [
+        "A request initiated by an external origin cannot trigger TTS or create an audio cache file.",
+        "Same-origin playback continues to work with the authorization signal.",
+        "Parallel uncached audio requests remain below the configured speech-generation concurrency limit."
+      ],
+      "rootCause": {
+        "evidenceRefs": [
+          "origin-guard",
+          "audio-route",
+          "tts-cache-miss"
+        ],
+        "summary": "The server applies the cross-origin request guard only to non-GET methods, but the audio GET performs local work. The violated invariant is that a page from another origin must not be able to invoke resource-consuming local actions without a same-origin authorization signal."
+      },
+      "ruleId": "cross-origin-resource-exhaustion.audio-get",
+      "severity": {
+        "changeConditions": "A reproduced browser request showing substantial sustained CPU or disk exhaustion across ordinary call sets would raise impact; proof that browser requests cannot reach the handler or that a route token/concurrency control prevents rendering would lower or remove the finding.",
+        "level": "low",
+        "rationale": "A user who opens a malicious page while the local app is running can trigger uncached local speech generation through a cross-origin GET. The endpoint is loopback-only, the request selects existing calls rather than arbitrary text, and per-line cache/deduplication limits repeat work. The likely impact is transient resource pressure on one laptop, so Low is appropriate."
+      },
+      "summary": "A malicious website can issue a simple GET to the loopback audio route. Because the server checks Origin only for non-GET methods, the request reaches audio rendering and can start macOS say processes and write cache files for uncached call lines. Browser response protections prevent the page from reading audio; the impact is limited to local resource consumption.",
+      "taxonomy": {
+        "category": "Cross-origin request resource exhaustion",
+        "cwe": [
+          "CWE-352",
+          "CWE-400"
+        ]
+      },
+      "title": "Cross-origin audio requests can trigger local speech generation",
+      "validation": {
+        "assertions": [
+          "GET bypasses the non-GET Origin check.",
+          "The audio route invokes render for a selected stored call.",
+          "A cache miss starts /usr/bin/say and writes the WAV cache.",
+          "No CORS allow header is emitted and the global response includes Cross-Origin-Resource-Policy: same-origin."
+        ],
+        "evidenceRefs": [
+          "origin-guard",
+          "audio-route",
+          "tts-cache-miss"
+        ],
+        "limitations": [
+          "The disposable end-to-end request was blocked before reaching the application by sandbox socket policy (listen EPERM).",
+          "Practical load depends on the number of existing uncached call lines and macOS speech performance."
+        ],
+        "method": "Static source-to-sink trace; bounded realistic HTTP reproduction attempted in a disposable copy.",
+        "summary": "The route and local TTS/cache sink are directly connected in source. The PoC could not start its disposable server because the environment denied listening on 127.0.0.1:48124 with EPERM. No browser or say invocation was observed dynamically."
+      }
+    }
+  ],
+  "scanId": "3a548dd_20261225T1054Z",
+  "schemaVersion": "1.0"
+}

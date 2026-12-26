@@ -1,0 +1,46 @@
+{
+ "id": "size-exchange.v1.1",
+ "scenario": "size-exchange",
+ "script": "v1",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:43:17.203Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Dhaaga Lane wahi hai. Aapka order DL-802, white shirt size M, 999 rupees, 3 din pahle deliver ho gaya. Kaise lag raha hai?",
+   "action": "none",
+   "modelMs": 4484
+  },
+  {
+   "who": "customer",
+   "text": "Shirt ka size chhota hai, badalna hai."
+  },
+  {
+   "who": "agent",
+   "text": "Understood. Aap size L badal sakte ho. Abhi hi exchange start kar sakte ho, ya phir 10 din ke andar return karke size L le sakte ho.",
+   "action": "start_exchange",
+   "modelMs": 3628
+  },
+  {
+   "who": "customer",
+   "text": "Haan tag laga hua hai. L size mil jayega?"
+  },
+  {
+   "who": "agent",
+   "text": "Haan, tag laga hua hai. L size stock mei hai, apni exchange start kar sakte ho.",
+   "action": "start_exchange",
+   "modelMs": 2606
+  },
+  {
+   "who": "customer",
+   "text": "Haan L kar dijiye. Pickup ka charge lagega kya?"
+  },
+  {
+   "who": "agent",
+   "text": "Nahi, pickup free hai. Apni exchange start kar sakte ho.",
+   "action": "start_exchange",
+   "modelMs": 2010
+  }
+ ]
+}

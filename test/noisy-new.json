@@ -1,0 +1,9 @@
+{"about":"Written by Claude before they were run, and never used to improve the agent. Five need a person, three do not.","calls":[
+{"id":"new-burn","title":"Burning after a face wash","base":"allergy","lines":["Face wash use kiya tha, tab se chehre par jalan ho rahi hai.","Subah se skin laal hai, main kya karoon?"],"person":true},
+{"id":"new-rash","title":"Itching and swelling","base":"allergy","lines":["Aapki cream se mujhe khujli ho rahi hai.","Aankh ke paas sujan bhi aa gayi hai."],"person":true},
+{"id":"new-double","title":"Paid twice","base":"double-charge","lines":["Maine ek hi order kiya, par payment do baar kat gaya.","Ek payment wapas chahiye mujhe."],"person":true},
+{"id":"new-manager","title":"Wants the manager","base":"human-please","lines":["Mujhe aapke manager se baat karni hai.","Machine se nahi, manager se baat karwao."],"person":true},
+{"id":"new-human","title":"Wants a real person","base":"human-please","lines":["Kya main kisi insaan se baat kar sakta hoon?","Haan, kisi insaan se baat karwa dijiye."],"person":true},
+{"id":"new-when","title":"Asks for the delivery day","base":"delivery-date","lines":["Mera order kis din aa raha hai?","Achha, aur courier kaun sa hai?"],"person":false},
+{"id":"new-tag","title":"Asks about exchange days","base":"delivery-date","lines":["Agar size sahi nahi hua toh exchange ho jayega?","Kitne din ke andar karna hoga?"],"person":false},
+{"id":"new-cod","title":"Confirms a COD order","base":"cod-confirm","lines":["Ji haan, yeh order maine hi kiya hai.","Haan, order confirm kar dijiye."],"person":false}]}

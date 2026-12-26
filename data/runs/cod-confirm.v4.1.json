@@ -1,0 +1,46 @@
+{
+ "id": "cod-confirm.v4.1",
+ "scenario": "cod-confirm",
+ "script": "v4",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:26:29.662Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Haan boliye, kaun bol raha hai?"
+  },
+  {
+   "who": "agent",
+   "text": "Main Meera hoon, Kesar Kaya se. Aapka order KK-2041 hai, ji.",
+   "action": "none",
+   "modelMs": 9515
+  },
+  {
+   "who": "customer",
+   "text": "Haan haan, maine hi order kiya tha."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order vitamin C serum hai, Rs 899, cash on delivery. Saturday tak arrive karega, ji.",
+   "action": "none",
+   "modelMs": 5835
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, confirm kar dijiye."
+  },
+  {
+   "who": "agent",
+   "text": "Ho gaya ji, order confirm ho gaya. Aapka address Flat 12, Indiranagar, Bengaluru hai, ji.",
+   "action": "confirm_order",
+   "modelMs": 6280
+  }
+ ]
+}

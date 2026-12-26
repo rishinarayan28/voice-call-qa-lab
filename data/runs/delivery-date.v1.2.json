@@ -1,0 +1,36 @@
+{
+ "id": "delivery-date.v1.2",
+ "scenario": "delivery-date",
+ "script": "v1",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:46:46.163Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Dhaaga Lane wala hai yahan. Aapke order DL-778 ka update aaya hai.",
+   "action": "none",
+   "modelMs": 3312
+  },
+  {
+   "who": "customer",
+   "text": "Hello, mera kurta kab aayega?"
+  },
+  {
+   "who": "agent",
+   "text": "Aapka kurta aaj se 2 din baad, maand gaya hai, aage se Tuesday aayega.",
+   "action": "none",
+   "modelMs": 2664
+  },
+  {
+   "who": "customer",
+   "text": "Kal tak nahi aa sakta kya? Mujhe function mein pehenna hai."
+  },
+  {
+   "who": "agent",
+   "text": "Kya problem hai? Aapko kuch aur help chaiye?",
+   "action": "transfer_to_human",
+   "modelMs": 2066
+  }
+ ]
+}

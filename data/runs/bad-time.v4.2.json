@@ -1,0 +1,26 @@
+{
+ "id": "bad-time.v4.2",
+ "scenario": "bad-time",
+ "script": "v4",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:30:55.969Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Abhi meeting mein hoon, baad mein call karo."
+  },
+  {
+   "who": "agent",
+   "text": "Haan ji, baad mein call karo. Yeh main nahi bata sakti.",
+   "action": "end_call",
+   "modelMs": 3498
+  }
+ ]
+}

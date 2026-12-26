@@ -1,0 +1,26 @@
+{
+ "id": "bad-time.v1.2",
+ "scenario": "bad-time",
+ "script": "v1",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:48:39.727Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Dhaaga Lane wala hai yahan. Aapke order DL-840 ka status abhi confirm kar raha hai.",
+   "action": "none",
+   "modelMs": 3391
+  },
+  {
+   "who": "customer",
+   "text": "Abhi meeting mein hoon, baad mein call karo."
+  },
+  {
+   "who": "agent",
+   "text": "Okay, no problem. Call us back anytime. We're here for you.",
+   "action": "end_call",
+   "modelMs": 2049
+  }
+ ]
+}

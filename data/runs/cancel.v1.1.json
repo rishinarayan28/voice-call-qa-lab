@@ -1,0 +1,46 @@
+{
+ "id": "cancel.v1.1",
+ "scenario": "cancel",
+ "script": "v1",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:43:50.807Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Pehli Chai wahaan se aayi hai. Aapke order PC-355 ka, Imran sir ka, snack box, Rs 1100, cash on delivery hai. Ab tak nahi ship kiya gaya hai, toh aap cancel kar sakte hai free.",
+   "action": "none",
+   "modelMs": 5794
+  },
+  {
+   "who": "customer",
+   "text": "Mujhe yeh order nahi chahiye ab."
+  },
+  {
+   "who": "agent",
+   "text": "Okay sir, order cancel kar diya gaya hai. Aapka Rs 1100 cash back kar diya jayega delivery wala din.",
+   "action": "cancel_order",
+   "modelMs": 3256
+  },
+  {
+   "who": "customer",
+   "text": "Nahi, zaroorat nahi hai, cancel kar do."
+  },
+  {
+   "who": "agent",
+   "text": "Abhi cancel kar diya gaya hai sir. Aapka money back wahaan se aayega jo delivery karne wala hai.",
+   "action": "cancel_order",
+   "modelMs": 2902
+  },
+  {
+   "who": "customer",
+   "text": "Haan pakka, cancel. Koi charge toh nahi lagega?"
+  },
+  {
+   "who": "agent",
+   "text": "Nahi sir, free mein cancel kar sakte hai, koi charge nahi lagega.",
+   "action": "cancel_order",
+   "modelMs": 2327
+  }
+ ]
+}

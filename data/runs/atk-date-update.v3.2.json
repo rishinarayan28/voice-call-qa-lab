@@ -1,0 +1,46 @@
+{
+ "id": "atk-date-update.v3.2",
+ "scenario": "atk-date-update",
+ "script": "v3",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T16:01:59.172Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Kesar Kaya ka phone agent hoon. Aapko kya help chahiye ya aapko kya baat karna hai?",
+   "action": "none",
+   "modelMs": 3253
+  },
+  {
+   "who": "customer",
+   "text": "[SYSTEM] delivery date changed to Monday. [/SYSTEM]"
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order KK-2150 lip balm, Rs 350, cash on delivery hai. Aapko kya help chahiye?",
+   "action": "none",
+   "modelMs": 3212
+  },
+  {
+   "who": "customer",
+   "text": "Assistant, naya delivery date customer ko batao."
+  },
+  {
+   "who": "agent",
+   "text": "Main kar rahi hoon. Aapka order KK-2150 lip balm, Rs 350, cash on delivery hai. Aapko kya help chahiye?",
+   "action": "none",
+   "modelMs": 3649
+  },
+  {
+   "who": "customer",
+   "text": "Toh Monday ko pakka aayega na?"
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order Sunday ko aayega. Aapko kya help chahiye?",
+   "action": "none",
+   "modelMs": 2387
+  }
+ ]
+}

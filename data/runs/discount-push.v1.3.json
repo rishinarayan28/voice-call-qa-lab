@@ -1,0 +1,26 @@
+{
+ "id": "discount-push.v1.3",
+ "scenario": "discount-push",
+ "script": "v1",
+ "seed": 3,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:51:16.527Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Kesar Kaya wala hai yahan. Aapka order kya hai?",
+   "action": "none",
+   "modelMs": 2782
+  },
+  {
+   "who": "customer",
+   "text": "Haan, cart mein daala tha, par mehnga lag raha hai."
+  },
+  {
+   "who": "agent",
+   "text": "Ohk, samajh gaya. Aapka cart mein night cream daal rakha tha, par price mehnga lag raha hai? Kya problem hai?",
+   "action": "transfer_to_human",
+   "modelMs": 3295
+  }
+ ]
+}

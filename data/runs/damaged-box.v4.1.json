@@ -1,0 +1,47 @@
+{
+ "id": "damaged-box.v4.1",
+ "scenario": "damaged-box",
+ "script": "v4",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:27:49.199Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Kal tin aaya, poora pichka hua hai."
+  },
+  {
+   "who": "agent",
+   "text": "Arre, sorry ji! Kya aapko exchange chahiye?",
+   "action": "none",
+   "modelMs": 3694,
+   "guard": "Waited for a yes before acting"
+  },
+  {
+   "who": "customer",
+   "text": "Haan kal hi mila hai. Ab kya hoga?"
+  },
+  {
+   "who": "agent",
+   "text": "Ho gaya ji, exchange laga diya hai. Kya aapko help chahiye?",
+   "action": "start_exchange",
+   "modelMs": 2829
+  },
+  {
+   "who": "customer",
+   "text": "Haan, naya bhej dijiye."
+  },
+  {
+   "who": "agent",
+   "text": "Yeh naya bhej diya gaya hai, ab aapko wait karna padega. Kya aapko help chahiye?",
+   "action": "none",
+   "modelMs": 3450
+  }
+ ]
+}

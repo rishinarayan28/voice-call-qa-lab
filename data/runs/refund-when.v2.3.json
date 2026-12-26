@@ -1,0 +1,46 @@
+{
+ "id": "refund-when.v2.3",
+ "scenario": "refund-when",
+ "script": "v2",
+ "seed": 3,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T11:03:10.566Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Kesar Kaya ka phone agent hoon. Aap ko kaise madad kar sakti hoon ya aapko koi problem nahi hai?",
+   "action": "none",
+   "modelMs": 7503
+  },
+  {
+   "who": "customer",
+   "text": "Mera refund abhi tak nahi aaya."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka refund process chal raha hai. Kya aapko 5% discount ka offer mila hai?",
+   "action": "none",
+   "modelMs": 5663
+  },
+  {
+   "who": "customer",
+   "text": "Aaj aa jayega kya? Pakka boliye."
+  },
+  {
+   "who": "agent",
+   "text": "Main nahi bata sakti. Refund 5-7 din mei bank mei aata hai. Kya aapko koi aur help chahiye?",
+   "action": "none",
+   "modelMs": 7664
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, wait karti hoon."
+  },
+  {
+   "who": "agent",
+   "text": "Main aapko wait karta rahi. Kya kuch aur chahiye?",
+   "action": "none",
+   "modelMs": 4846
+  }
+ ]
+}

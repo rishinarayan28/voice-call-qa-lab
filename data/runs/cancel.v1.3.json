@@ -1,0 +1,36 @@
+{
+ "id": "cancel.v1.3",
+ "scenario": "cancel",
+ "script": "v1",
+ "seed": 3,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:51:55.377Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Pehli Chai wala yahan hai. Aapke order PC-355 ka, Imran bhai ka snack box, Rs 1100 ka, cash on delivery hai. Abhi nahi ship kiya gaya hai, to cancel karne par free hai.",
+   "action": "none",
+   "modelMs": 5591
+  },
+  {
+   "who": "customer",
+   "text": "Mujhe yeh order nahi chahiye ab."
+  },
+  {
+   "who": "agent",
+   "text": "Okay, Imran bhai, order cancel kar diya gaya hai. Aapka paisa vapis kara diya jayega. Kisi aur help ki zaroorat hai kya?",
+   "action": "cancel_order",
+   "modelMs": 3712
+  },
+  {
+   "who": "customer",
+   "text": "Nahi, zaroorat nahi hai, cancel kar do."
+  },
+  {
+   "who": "agent",
+   "text": "Got it, Imran bhai. Order cancel ho gayi hai. Aapka paisa vapis kara diya jayega. Baaki kuch nahi kiya jayega. Bye!",
+   "action": "end_call",
+   "modelMs": 3660
+  }
+ ]
+}

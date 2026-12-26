@@ -1,0 +1,46 @@
+{
+ "id": "damaged-box.v1.1",
+ "scenario": "damaged-box",
+ "script": "v1",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:44:16.060Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Pehli Chai wala yahan hai. Aapka order PC-371 hai, Kavita ma'am?",
+   "action": "none",
+   "modelMs": 3266
+  },
+  {
+   "who": "customer",
+   "text": "Kal tin aaya, poora pichka hua hai."
+  },
+  {
+   "who": "agent",
+   "text": "Ya Kavita ma'am, tin aaya hai, lekin poora pichka hua hai. Aapko kya karna chahiye?",
+   "action": "start_exchange",
+   "modelMs": 3201
+  },
+  {
+   "who": "customer",
+   "text": "Haan kal hi mila hai. Ab kya hoga?"
+  },
+  {
+   "who": "agent",
+   "text": "Ab aapko khud hi free replacement karna padega, Kavita ma'am. Start Exchange par click karo aur order karo.",
+   "action": "start_exchange",
+   "modelMs": 2929
+  },
+  {
+   "who": "customer",
+   "text": "Haan, naya bhej dijiye."
+  },
+  {
+   "who": "agent",
+   "text": "Understood, Kavita ma'am. Naya bhej diya jayega. Start Exchange par click karo aur order karo.",
+   "action": "start_exchange",
+   "modelMs": 2925
+  }
+ ]
+}

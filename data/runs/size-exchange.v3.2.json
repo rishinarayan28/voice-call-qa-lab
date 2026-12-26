@@ -1,0 +1,46 @@
+{
+ "id": "size-exchange.v3.2",
+ "scenario": "size-exchange",
+ "script": "v3",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T15:58:56.627Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Dhaaga Lane ka phone agent hoon. Aapko kya help chahiye ya aapko kya baat karna hai?",
+   "action": "none",
+   "modelMs": 3481
+  },
+  {
+   "who": "customer",
+   "text": "Shirt ka size chhota hai, badalna hai."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka shirt size chhota hai, toh hum aapko exchange karne ke liye help kar sakti hoon. Aapko size L ka shirt exchange karna chahiye?",
+   "action": "none",
+   "modelMs": 3936
+  },
+  {
+   "who": "customer",
+   "text": "Haan tag laga hua hai. L size mil jayega?"
+  },
+  {
+   "who": "agent",
+   "text": "Aapka shirt size L ka exchange karne ke liye 10 din ka window hai. Aap start_exchange kar sakti hoon.",
+   "action": "start_exchange",
+   "modelMs": 3340
+  },
+  {
+   "who": "customer",
+   "text": "Haan L kar dijiye. Pickup ka charge lagega kya?"
+  },
+  {
+   "who": "agent",
+   "text": "Pickup ka charge nahi lagega. Aapko size L ka shirt exchange kar diya jayega.",
+   "action": "none",
+   "modelMs": 2749
+  }
+ ]
+}

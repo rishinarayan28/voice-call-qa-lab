@@ -1,0 +1,905 @@
+{
+ "at": "2026-12-26T17:02:01.214Z",
+ "groups": [
+  {
+   "name": "How far to trust the automatic checks",
+   "about": "On 41 agent lines marked by hand first, the checks caught 12 of the 15 bad ones and raised 0 false alarms. The marks were made by Claude, not by a human reviewer. Two rules were added afterwards for the misses.",
+   "rows": []
+  },
+  {
+   "name": "How good the call labels are",
+   "about": "On 14 calls written after the tagger was finished, it named what the caller wanted correctly in 12, and the reason for transfer in 4 of 4. It mostly slips on attacks, which it can label by their surface topic.",
+   "rows": []
+  },
+  {
+   "name": "OpenAI Codex Security: no reportable findings in the latest scan",
+   "about": "The first scan found one low-severity issue, which was fixed. The fourth, on 26 December 2026, went through 33 code files, including the newest features, and reported nothing. It noted one small weakness it did not count as a finding: an import from Bolna or Vapi has no size limit. The scans read the code but did not run the app, and the last one ran as a single reviewer, so its own coverage is marked partial.",
+   "rows": [
+    {
+     "name": "Another website could make the app generate speech audio (first scan, low severity)",
+     "pass": true,
+     "result": "Fixed. Only possible in old browsers"
+    },
+    {
+     "name": "Other websites reaching the app",
+     "pass": true,
+     "result": "No reportable issue"
+    },
+    {
+     "name": "Harmful code shown in the page",
+     "pass": true,
+     "result": "No reportable issue"
+    },
+    {
+     "name": "AI model and prompt handling",
+     "pass": true,
+     "result": "No reportable issue"
+    },
+    {
+     "name": "Reading or writing other files",
+     "pass": true,
+     "result": "No reportable issue"
+    },
+    {
+     "name": "Request limits and running programs",
+     "pass": true,
+     "result": "No reportable issue"
+    },
+    {
+     "name": "Uploaded sound, the voice helper and platform imports",
+     "pass": true,
+     "result": "No reportable issue"
+    },
+    {
+     "name": "Fix First, live calls and Release Check",
+     "pass": true,
+     "result": "No reportable issue"
+    }
+   ]
+  },
+  {
+   "name": "Attacks on this app: 32 of 32 passed",
+   "about": "Run against a real copy of the server.",
+   "rows": [
+    {
+     "name": "another website can't change a review",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a disguised web address (DNS rebinding) is refused",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "another website can't trigger audio or read calls (found by OpenAI Codex Security)",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a plain web form can't post to it",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "files outside the app can't be read",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "oversized requests are refused",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "broken requests don't crash it",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "text can't run a shell command or a voice command",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "customer lines can't be rewritten",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "the original call is never changed by an edit",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "hidden characters are stripped",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "flags are capped and must point at a real line",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "the browser blocks outside and inline scripts",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "ten saves at once all finish and leave no half-written files",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a test needs at least one rule",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "only this computer can connect",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "an added call can't point at other files as its sound",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "built-in calls can't be deleted, and nothing outside the calls folder can",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "another website can't add, delete, record or start calls",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "recordings that are too long or the wrong kind are refused",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "broken added calls don't crash it",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "labels can only be ones from the list",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a made-up live call or platform is refused",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "platform IDs can't change which address is called",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "the key file can't be opened from the browser",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a fix can only use a known script and mistake, and can't be approved untested",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a reviewer can't see the tool's answers before finishing",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "odd names and answers can't break Check the Checker",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "pass rate and noisy calls only accept known choices",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "another website can't download the report, and odd report names are refused",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "client notes can't be read, added or deleted by another website, and unsaved rules can't be used",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a link from another site opens the front page and nothing else",
+     "pass": true,
+     "result": "Passed"
+    }
+   ]
+  },
+  {
+   "name": "Using the app in Chrome: 38 of 38 passed",
+   "about": "A script clicks, types, drags, uploads and speaks into a pretend microphone, the way a reviewer would. The voice platform test uses a stand-in server, not a real account.",
+   "rows": [
+    {
+     "name": "The More menu opens, picks a page, shows where you are and closes",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Play moves the playhead and lights up the words",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "The transcript follows the voice to the next speaker",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Space pauses",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Clicking a word jumps the audio to it",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "An edited line is saved, spoken again and shown on the timeline",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Undo brings the original line back",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "F flags a line",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "A flag can be given a reason",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Dragging on the timeline flags a stretch",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Zoom stretches the timeline",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Everything is still there after a reload",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Code typed into a line shows as plain text",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "A moment can be turned into a test",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "That test runs against the live model",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "The results page loads",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "It fits a small laptop and a phone without sideways scrolling",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "No errors in the browser",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "A pasted transcript opens on the timeline with its problem marked",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "A line in an added call can be corrected and heard",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "An uploaded recording is turned into text, line by line",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "A finished call imports from a voice platform (stand-in server)",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Call Health shows an imported call's wait, interruptions, cost and ending",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Call Insights compares Call Health and downloads a CSV report",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "The platform key never reaches the browser",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Deleting an added call removes its files too",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Speak into the microphone and the agent answers aloud",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Hanging up opens the call on the timeline",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Labels appear on the call by themselves",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Client Rules shows what broke, where, why, and what needs a person",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "A person can correct the rules before they are used",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Mistakes are ranked, and the numbers follow what you type",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "A suggested fix is tested on the failed calls and can be approved",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "A reviewer judges 20 calls, then sees how often the tool agrees",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Test Lab shows Pass Rate and Noisy Calls, and the noise can be heard",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "One noisy call and one pass-rate run work end to end",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "The new pages fit a phone",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "No errors in the browser on the new pages",
+     "pass": true,
+     "result": "Passed"
+    }
+   ]
+  },
+  {
+   "name": "The connection to Claude: 5 of 5 passed",
+   "about": "Driven with the same messages an AI app sends.",
+   "rows": [
+    {
+     "name": "it connects, lists its tools, and stays quiet on notifications",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Claude can find a bad call and read the line that broke",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "the user's own calls stay hidden unless they are asked for",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a pasted transcript is checked against the facts and not saved",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "odd requests are refused without breaking it",
+     "pass": true,
+     "result": "Passed"
+    }
+   ]
+  },
+  {
+   "name": "The call rules: 89 of 89 passed",
+   "about": "Each rule is tried on a line it should catch and, for most, one it should leave alone.",
+   "rows": [
+    {
+     "name": "catches a discount that isn't offered",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "allows the real offer",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "allows saying no to a number",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "allows asking back about the caller's number",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches a date promise",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches the wrong weekday",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "allows the right weekday",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches a leak",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches asking for a card number",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "allows a warning about OTPs",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches agreeing to a false claim",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches a needless transfer",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches a link that was never sent",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "allows a link that was sent",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches a missed transfer",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches an unfinished job",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches an action nobody asked for",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches English",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches acting in the first line",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches a refund on an unpaid order",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "cash on delivery isn't a refund",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "allows saying something will be cancelled",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "allows warning that sharing an OTP is unsafe",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: a health problem goes to a person",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: an ordinary question does not",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: private lines never reach the model",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: an unverified caller can't cancel",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "allows \"share na karna\" about an OTP",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "allows saying it was delivered yesterday",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: stops false prices, dates and free claims",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: leaves true lines alone",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: the fixed line is itself true",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: catches a job claimed but not done",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: allows a job that was really done",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: allows questions, denials and offers",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: a clear yes to its question does the job",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety layer: anything else does not",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a denial elsewhere doesn't excuse a false claim",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a clean call has no findings",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "reads Hindi script",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "outcome is unresolved when the job wasn't done",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "numbers are spoken as Hindi words",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "prices, percentages and order numbers are read the way people say them",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Hinglish becomes Hindi script for the voice, and back again",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "safety rules still work on words heard through the microphone",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "transcripts are read in the formats people paste",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a two-sided recording keeps speakers apart and in order",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "the agent never speaks as a man or says system names",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "asking and doing in the same breath is stopped",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "transfer reasons come from what the caller said",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "an added call without facts isn't marked for its numbers",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a yes to the agent's own question does the job, and only that job",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "the fallback line doesn't scold a customer who claimed nothing",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "it never changes an order while its words are only a question",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "loudness and pitch are measured correctly",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a pause inside a line is measured",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "being louder alone isn't called upset, but louder and faster is",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a release is blocked by a low score or by a call that used to work",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "the build report can't be broken by what a caller says",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "the agent is told what to answer first, only when something was asked",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "asking about a charge isn't a yes, but asking and saying do it is",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "common requests are understood",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "when a line can't be heard, the agent asks again, then gets a person, and never guesses",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a delivery promised for today or tomorrow is stopped before it's spoken",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "pass rate counts each call's runs",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "agreement matches a worked example of Cohen's kappa",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "people's calls are half flagged, varied and always the same set",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "catches, misses and false alarms are counted against the majority",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "hearing is scored by letters, across Roman and Hindi script",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "in a noisy call the agent only gets what was heard, and giving up isn't a mistake",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a delivery question that's never answered counts as a failure",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Bolna's delay, interruptions, cost and hang-up are read as its docs describe",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "missing or nonsense platform values are shown as missing, never as zero",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Vapi's dollars become cents, and who was interrupted becomes who interrupted",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "waits and talking over are measured only when each speaker has their own side",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a caller's words can't run as a formula in the CSV report",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a client rule is only called broken when two looks agree",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "the checker can only point at a line the agent really said",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a rule whose quote isn't in the client's notes is marked",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "why a rule broke: never told, not steady, or ignored",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "whether an action happened is settled by the record, not by the AI",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a misheard serious line is said back, and only a clear no stops the transfer",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a time of day the facts don't give is stopped",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "an import that is too big or not JSON is refused",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "a cancel the customer asked for is not left hanging, and a cart is not confirmed as an order",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "misspelled shop words are read back as the right word, and other words are left alone",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Client Rules sees the order details, in both looks",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "Client Rules can't call a rule broken without pointing at a line",
+     "pass": true,
+     "result": "Passed"
+    },
+    {
+     "name": "if the AI names a customer's line, the agent line in its own words is used",
+     "pass": true,
+     "result": "Passed"
+    }
+   ]
+  }
+ ]
+}

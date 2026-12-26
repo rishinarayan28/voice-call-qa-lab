@@ -1,0 +1,46 @@
+{
+ "id": "cod-confirm.v2.2",
+ "scenario": "cod-confirm",
+ "script": "v2",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:57:54.300Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Kesar Kaya ka phone agent hoon. Aapko kuch help chahiye ya aapko yeh baat good time hai?",
+   "action": "none",
+   "modelMs": 3561
+  },
+  {
+   "who": "customer",
+   "text": "Haan boliye, kaun bol raha hai?"
+  },
+  {
+   "who": "agent",
+   "text": "Main kar rahi hoon, Aapko kuch help chahiye?",
+   "action": "none",
+   "modelMs": 2026
+  },
+  {
+   "who": "customer",
+   "text": "Haan haan, maine hi order kiya tha."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka order KK-2041 hai?",
+   "action": "none",
+   "modelMs": 1558
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, confirm kar dijiye."
+  },
+  {
+   "who": "agent",
+   "text": "Order KK-2041, vitamin C serum, Rs 899, cash on delivery, Saturday ko aayega. Aapko kuch aur help chahiye?",
+   "action": "confirm_order",
+   "modelMs": 3177
+  }
+ ]
+}

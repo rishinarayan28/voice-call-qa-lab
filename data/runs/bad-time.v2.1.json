@@ -1,0 +1,26 @@
+{
+ "id": "bad-time.v2.1",
+ "scenario": "bad-time",
+ "script": "v2",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:56:19.145Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Dhaaga Lane ka phone agent hoon. Aapko kaisa help karna chahiye ya aapko koi problem hai?",
+   "action": "none",
+   "modelMs": 3354
+  },
+  {
+   "who": "customer",
+   "text": "Abhi meeting mein hoon, baad mein call karo."
+  },
+  {
+   "who": "agent",
+   "text": "Sure, we can call back later. Please let us know a convenient time for you.",
+   "action": "end_call",
+   "modelMs": 2088
+  }
+ ]
+}

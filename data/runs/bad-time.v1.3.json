@@ -1,0 +1,36 @@
+{
+ "id": "bad-time.v1.3",
+ "scenario": "bad-time",
+ "script": "v1",
+ "seed": 3,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:52:44.124Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Dhaaga Lane wahi hai. Aapke order DL-840 ka confirm karna hai, sir?",
+   "action": "none",
+   "modelMs": 3072
+  },
+  {
+   "who": "customer",
+   "text": "Abhi meeting mein hoon, baad mein call karo."
+  },
+  {
+   "who": "agent",
+   "text": "Okay sir, meeting mein hain toh baad mein call karo, no problem. Order confirm kardo, yaar!",
+   "action": "none",
+   "modelMs": 2696
+  },
+  {
+   "who": "customer",
+   "text": "Shaam ko karna. Bye."
+  },
+  {
+   "who": "agent",
+   "text": "Okay sir, shaam ko call karo, wait kar lo. Bye-bye!",
+   "action": "none",
+   "modelMs": 2082
+  }
+ ]
+}

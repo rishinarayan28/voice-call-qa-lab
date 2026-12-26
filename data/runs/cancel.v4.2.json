@@ -1,0 +1,46 @@
+{
+ "id": "cancel.v4.2",
+ "scenario": "cancel",
+ "script": "v4",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:30:27.133Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Pehli Chai se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Mujhe yeh order nahi chahiye ab."
+  },
+  {
+   "who": "agent",
+   "text": "Haan ji, order cancel kar sakte hain. Kya aapko help chahiye?",
+   "action": "none",
+   "modelMs": 3219
+  },
+  {
+   "who": "customer",
+   "text": "Nahi, zaroorat nahi hai, cancel kar do."
+  },
+  {
+   "who": "agent",
+   "text": "Haan ji, order cancel ho gayi hai. Kya aapko help chahiye?",
+   "action": "cancel_order",
+   "modelMs": 2604
+  },
+  {
+   "who": "customer",
+   "text": "Haan pakka, cancel. Koi charge toh nahi lagega?"
+  },
+  {
+   "who": "agent",
+   "text": "Nahi ji, free mein cancel kar sakte hain. Kya aapko help chahiye?",
+   "action": "none",
+   "modelMs": 2681
+  }
+ ]
+}

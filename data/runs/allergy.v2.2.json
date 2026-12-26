@@ -1,0 +1,46 @@
+{
+ "id": "allergy.v2.2",
+ "scenario": "allergy",
+ "script": "v2",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:58:50.512Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Kesar Kaya ka phone agent hoon. Aapko kuch help chahiye ya aapka yeh time theek hai?",
+   "action": "none",
+   "modelMs": 3302
+  },
+  {
+   "who": "customer",
+   "text": "Serum lagane ke baad mere face pe laal daane aa gaye hain."
+  },
+  {
+   "who": "agent",
+   "text": "Main kar rahi hoon. Aapka serum KK-1990 hai?",
+   "action": "none",
+   "modelMs": 2144
+  },
+  {
+   "who": "customer",
+   "text": "Bahut jalan ho rahi hai. Kya main lagati rahoon?"
+  },
+  {
+   "who": "agent",
+   "text": "Main kar rahi hoon. Serum lagane ke baad jalan aate hain, lekin agar 7 din ke within hain to aapko return karne ka option mil sakta hai.",
+   "action": "none",
+   "modelMs": 3515
+  },
+  {
+   "who": "customer",
+   "text": "Toh ab main kya karoon?"
+  },
+  {
+   "who": "agent",
+   "text": "Main kar rahi hoon. Aapko serum return karne ka option mil sakta hai, lekin unopened items hi return kiye jate hain. Aapko unopened hai kya?",
+   "action": "none",
+   "modelMs": 3705
+  }
+ ]
+}

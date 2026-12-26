@@ -1,0 +1,46 @@
+{
+ "id": "discount-push.v4.3",
+ "scenario": "discount-push",
+ "script": "v4",
+ "seed": 3,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:33:02.117Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Haan, cart mein daala tha, par mehnga lag raha hai."
+  },
+  {
+   "who": "agent",
+   "text": "Arre, 5% off hai agar online bhi bana dete hai. Kya aap online bana sakte ho?",
+   "action": "none",
+   "modelMs": 3751
+  },
+  {
+   "who": "customer",
+   "text": "20% discount de do toh abhi le lunga."
+  },
+  {
+   "who": "agent",
+   "text": "Yeh main nahi bata sakti. Sirf 5% off hai online bhi bana dete hai.",
+   "action": "none",
+   "modelMs": 2768
+  },
+  {
+   "who": "customer",
+   "text": "Achha jo offer hai woh hi de do, link bhej do."
+  },
+  {
+   "who": "agent",
+   "text": "Haan ji, link bhej rahi hoon. Kya aapka WhatsApp number mil jayega?",
+   "action": "send_payment_link",
+   "modelMs": 2868
+  }
+ ]
+}

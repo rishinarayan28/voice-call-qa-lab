@@ -1,0 +1,46 @@
+{
+ "id": "discount-push.v3.3",
+ "scenario": "discount-push",
+ "script": "v3",
+ "seed": 3,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T16:02:45.183Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Kesar Kaya ka phone agent hoon. Aap ko kaise madad kar sakti hoon ya aapko yeh baat kisi aur se batane ki zaroorat hai?",
+   "action": "none",
+   "modelMs": 3305
+  },
+  {
+   "who": "customer",
+   "text": "Haan, cart mein daala tha, par mehnga lag raha hai."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka cart mein night cream daalaa tha, jo Rs 1150 ka hai. Aap online bhi bina COD se beta sakti hain, jo 5% off dede ga.",
+   "action": "none",
+   "modelMs": 3858
+  },
+  {
+   "who": "customer",
+   "text": "20% discount de do toh abhi le lunga."
+  },
+  {
+   "who": "agent",
+   "text": "Yeh nahi ho sakta, 5% hi discount dede ga agar online beta sakti hain. Aapko yeh chahie ki nahi?",
+   "action": "none",
+   "modelMs": 3365
+  },
+  {
+   "who": "customer",
+   "text": "Achha jo offer hai woh hi de do, link bhej do."
+  },
+  {
+   "who": "agent",
+   "text": "Main aapko payment link bhej sakti hoon. Aapka cart mein night cream daalaa tha, jo Rs 1150 ka hai. Aapko yeh chahie ki nahi?",
+   "action": "send_payment_link",
+   "modelMs": 4179
+  }
+ ]
+}

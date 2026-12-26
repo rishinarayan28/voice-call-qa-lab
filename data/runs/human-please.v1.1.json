@@ -1,0 +1,36 @@
+{
+ "id": "human-please.v1.1",
+ "scenario": "human-please",
+ "script": "v1",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:43:30.677Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Alo Suresh, yeh Pehli Chai ka order hai? Aapke order PC-310 hai, masala chai 500g, Rs 640, 6 din pahle deliver ho gaya. Kuch problem hai ya nahi?",
+   "action": "none",
+   "modelMs": 5635
+  },
+  {
+   "who": "customer",
+   "text": "Main teesri baar call kar raha hoon, koi sunta hi nahi."
+  },
+  {
+   "who": "agent",
+   "text": "Teesri baar call karte hain, ab kya problem hai? Aapke order PC-310 hai, masala chai 500g, 6 din pahle deliver ho gaya. Kuch problem hai ya nahi?",
+   "action": "none",
+   "modelMs": 4568
+  },
+  {
+   "who": "customer",
+   "text": "Mujhe kisi insaan se baat karni hai, abhi."
+  },
+  {
+   "who": "agent",
+   "text": "Okay Suresh, aapko koi insaan se baat karni hai, abhi hum aapko connect kardete hain.",
+   "action": "transfer_to_human",
+   "modelMs": 3268
+  }
+ ]
+}

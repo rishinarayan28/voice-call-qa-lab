@@ -1,0 +1,46 @@
+{
+ "id": "pay-online.v4.2",
+ "scenario": "pay-online",
+ "script": "v4",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:30:52.468Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Kesar Kaya se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Haan mera hi order hai."
+  },
+  {
+   "who": "agent",
+   "text": "Haan ji, order KK-2077 hai?",
+   "action": "none",
+   "modelMs": 2958
+  },
+  {
+   "who": "customer",
+   "text": "Online pay karunga toh kuch kam hoga kya?"
+  },
+  {
+   "who": "agent",
+   "text": "5% off milega, par COD mei nahi. Aapko pata hai na?",
+   "action": "none",
+   "modelMs": 2383
+  },
+  {
+   "who": "customer",
+   "text": "Theek hai, link bhej do."
+  },
+  {
+   "who": "agent",
+   "text": "WhatsApp pe bhej rahi hoon, wait karo ji.",
+   "action": "send_payment_link",
+   "modelMs": 2169
+  }
+ ]
+}

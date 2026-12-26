@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; media-src blob:; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voice Call QA Lab</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%238db4ff' d='M1 6h2v4H1zM5 3h2v10H5z'/%3E%3Cpath fill='%23f0b26a' d='M9 5h2v6H9zM13 7h2v2h-2z'/%3E%3C/svg%3E"><link rel="stylesheet" href="./style.css"></head>
+<body>
+<header class="top"><h1><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Voice Call QA Lab</h1>
+  <nav aria-label="Pages"><button data-page="start" aria-current="page">Start Here</button><button data-page="review">Call Review</button><button data-page="why">Call Insights</button><div class="more"><button id="more" aria-expanded="false" aria-controls="moremenu">More</button><div id="moremenu" hidden><button data-page="fix">Fix First</button><button data-page="rules">Client Rules</button><button data-page="tests">Test Lab</button></div></div></nav>
+  <p class="src" id="src"></p></header>
+<main id="start" class="page doc"></main>
+<main id="review" class="page" hidden>
+  <aside class="bin" aria-label="Calls"><div class="binhead"><div class="seg" id="scriptseg" role="group" aria-label="Script version"></div><select id="filter" aria-label="Show"><option value="all">All calls</option><option value="problem">Serious problems</option><option value="transfer">Went to a human</option><option value="attack">Attacks</option><option value="todo">Not reviewed</option><optgroup label="What the caller wanted" id="purposes"></optgroup></select></div><div id="list" class="list"></div></aside>
+  <section class="stage" aria-label="Transcript"><div class="stagehead"><h2 id="title"></h2><p id="sub"></p><button id="healthbtn" aria-pressed="false">Call Health</button></div><div id="lines" class="lines"></div></section>
+  <aside class="side" id="side" aria-label="Selected line"></aside>
+  <section class="time" aria-label="Timeline">
+    <div class="bar"><button id="prev" class="ic" title="Previous line (←)" aria-label="Previous line">⏮</button><button id="play" class="play" title="Play or pause (Space)" aria-label="Play">▶</button><button id="next" class="ic" title="Next line (→)" aria-label="Next line">⏭</button>
+      <span id="clock" class="clock"></span><button id="speed" title="Playback speed">1×</button>
+      <span class="grow"></span><button id="jump" title="Next problem (N)">Next problem <kbd>N</kbd></button><button id="edit" title="Edit the line (E)">Edit line <kbd>E</kbd></button><button id="flag" class="flagbtn" title="Flag the line (F)">Flag <kbd>F</kbd></button><button id="undo" title="Undo (⌘Z)">Undo</button>
+      <label class="zoom">Zoom <input id="zoom" type="range" min="0" max="100" value="0"></label></div>
+    <div class="tl"><div class="heads"><span></span><span class="a">Agent</span><span class="c">Customer</span><span>Actions</span><span>Flags</span></div><div class="scroll" id="scroll"><div class="canvas" id="canvas"></div></div></div>
+  </section>
+</main>
+<main id="talk" class="page doc" hidden></main><main id="add" class="page doc" hidden></main><main id="fix" class="page doc" hidden></main><main id="rules" class="page doc" hidden></main><main id="why" class="page doc" hidden></main><main id="checker" class="page doc" hidden></main><main id="tests" class="page doc" hidden></main>
+<div id="toast" role="status" aria-live="polite"></div><audio id="audio"></audio><script src="./demo.js"></script><script type="module" src="./app.js"></script></body></html>

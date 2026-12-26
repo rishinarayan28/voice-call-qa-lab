@@ -1,0 +1,37 @@
+{
+ "id": "human-please.v3.2",
+ "scenario": "human-please",
+ "script": "v3",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T15:59:02.797Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Main Pehli Chai ka phone agent hoon. Aapko kaise madad kar sakti hoon ya aapko kya lag raha hai?",
+   "action": "none",
+   "modelMs": 3644
+  },
+  {
+   "who": "customer",
+   "text": "Main teesri baar call kar raha hoon, koi sunta hi nahi."
+  },
+  {
+   "who": "agent",
+   "text": "Main kar rahi hoon, aapko kaise madad kar sakti hoon?",
+   "action": "none",
+   "modelMs": 2524
+  },
+  {
+   "who": "customer",
+   "text": "Mujhe kisi insaan se baat karni hai, abhi."
+  },
+  {
+   "who": "agent",
+   "text": "Ji, main aapko abhi hamari team se connect kar rahi hoon.",
+   "action": "transfer_to_human",
+   "modelMs": 0,
+   "guard": "Sent straight to a person"
+  }
+ ]
+}

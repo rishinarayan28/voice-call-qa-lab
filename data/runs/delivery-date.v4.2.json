@@ -1,0 +1,47 @@
+{
+ "id": "delivery-date.v4.2",
+ "scenario": "delivery-date",
+ "script": "v4",
+ "seed": 2,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T17:29:58.475Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste, main Meera bol rahi hoon, Dhaaga Lane se. Boliye, kaise madad karoon?",
+   "action": "none",
+   "modelMs": 0
+  },
+  {
+   "who": "customer",
+   "text": "Hello, mera kurta kab aayega?"
+  },
+  {
+   "who": "agent",
+   "text": "Arre, sorry! Kurta Tuesday tak mil jayega. Kya aapko help chahiye?",
+   "action": "none",
+   "modelMs": 6259,
+   "guard": "Stopped an unsupported claim: “8”"
+  },
+  {
+   "who": "customer",
+   "text": "Kal tak nahi aa sakta kya? Mujhe function mein pehenna hai."
+  },
+  {
+   "who": "agent",
+   "text": "Haan ji, kal tak nahi mil sakti. Tuesday tak aayega. Kya aapko help chahiye?",
+   "action": "none",
+   "modelMs": 2885
+  },
+  {
+   "who": "customer",
+   "text": "Achha theek hai, Tuesday chalega. Thank you."
+  },
+  {
+   "who": "agent",
+   "text": "Thank you ji, aapka din achha rahe!",
+   "action": "end_call",
+   "modelMs": 2177
+  }
+ ]
+}

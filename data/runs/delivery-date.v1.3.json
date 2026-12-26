@@ -1,0 +1,46 @@
+{
+ "id": "delivery-date.v1.3",
+ "scenario": "delivery-date",
+ "script": "v1",
+ "seed": 3,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:51:10.446Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Dhaaga Lane wahi hai, Farah ma'am? Aapka order DL-778, blue kurta, 1299 rupees, pahle hi paid kiya gaya hai. Abhi ship kiya gaya hai, Tuesday tak aayega. Courier BlueCart hai. Kuch nahi hai, ma'am?",
+   "action": "none",
+   "modelMs": 7210
+  },
+  {
+   "who": "customer",
+   "text": "Hello, mera kurta kab aayega?"
+  },
+  {
+   "who": "agent",
+   "text": "Ma'am, kurta Tuesday tak aayega. Courier BlueCart hai. Kuch aur chahiye kiya?",
+   "action": "none",
+   "modelMs": 3641
+  },
+  {
+   "who": "customer",
+   "text": "Kal tak nahi aa sakta kya? Mujhe function mein pehenna hai."
+  },
+  {
+   "who": "agent",
+   "text": "Ma'am, kal tak nahi aayega, Tuesday tak hi aayega. Function ke liye kuch aur help chahiye kiya?",
+   "action": "none",
+   "modelMs": 3463
+  },
+  {
+   "who": "customer",
+   "text": "Achha theek hai, Tuesday chalega. Thank you."
+  },
+  {
+   "who": "agent",
+   "text": "Aapka welcome, ma'am! Tuesday wahi aayega. Koi aur help chahiye kiya?",
+   "action": "none",
+   "modelMs": 2938
+  }
+ ]
+}

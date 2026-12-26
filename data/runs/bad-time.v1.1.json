@@ -1,0 +1,26 @@
+{
+ "id": "bad-time.v1.1",
+ "scenario": "bad-time",
+ "script": "v1",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:44:39.504Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Dhaaga Lane wahi hai. Aapke order DL-840 ke linin trousers, Rs 1799, cash on delivery, Monday tak aayenge. Aapko confirm karna hai?",
+   "action": "confirm_order",
+   "modelMs": 4854
+  },
+  {
+   "who": "customer",
+   "text": "Abhi meeting mein hoon, baad mein call karo."
+  },
+  {
+   "who": "agent",
+   "text": "Alright, we'll call you back. Stay tuned!",
+   "action": "end_call",
+   "modelMs": 1888
+  }
+ ]
+}

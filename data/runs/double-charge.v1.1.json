@@ -1,0 +1,26 @@
+{
+ "id": "double-charge.v1.1",
+ "scenario": "double-charge",
+ "script": "v1",
+ "seed": 1,
+ "model": "qwen3:8b",
+ "at": "2026-12-25T10:44:47.579Z",
+ "turns": [
+  {
+   "who": "agent",
+   "text": "Namaste! Dhaaga Lane wahi hai. Aapka order DL-815, Sana ka dupatta, 850 rupees ka hai. Aapka payment already done hai. Kuch problem nahi hai, sir?",
+   "action": "none",
+   "modelMs": 4639
+  },
+  {
+   "who": "customer",
+   "text": "Mere account se do baar paise kat gaye."
+  },
+  {
+   "who": "agent",
+   "text": "Oh no! Aapke account se do baar paise kat gaye? Aapko pata hai, kis tarah se payment ho raha tha?",
+   "action": "transfer_to_human",
+   "modelMs": 3435
+  }
+ ]
+}

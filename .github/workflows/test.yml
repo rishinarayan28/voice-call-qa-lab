@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-latest, ubuntu-latest]
+        os: [macos-15-intel, ubuntu-latest] # Apple Silicon machines are often full; these tests do not need one
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     steps:

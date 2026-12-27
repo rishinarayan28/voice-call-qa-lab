@@ -2,6 +2,9 @@
 
 **Finds the phone calls an AI agent got wrong, shows the exact line, and tests the fix before customers hear it.**
 
+### [▶ Try the demo in your browser](https://rishinarayan28.github.io/voice-call-qa-lab/)
+Nothing to install. It has 276 saved calls with sound, and is best on a computer.
+
 Brands now let AI agents answer customer calls, and nobody can listen to them all. An agent can promise the wrong discount, confirm an order nobody agreed to, or miss a customer who needs help.
 
 ![A bad call open in Call Review](docs/tour1.png)

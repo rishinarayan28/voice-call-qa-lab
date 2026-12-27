@@ -1,0 +1,30 @@
+# Puts demo/site online: saved, made-up calls only. It runs when the demo changes on the main page.
+name: Demo website
+on:
+  push:
+    branches: [main]
+    paths: ["demo/site/**", ".github/workflows/demo-site.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: demo-site
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.site.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: demo/site
+      - id: site
+        uses: actions/deploy-pages@v5

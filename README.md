@@ -12,7 +12,7 @@ Brands now let AI agents answer customer calls, and nobody can listen to them al
 You need [Node.js](https://nodejs.org) 22 or newer and [Git](https://git-scm.com). Open a terminal and paste this:
 
 ```
-npx github:rishinarayan28/voice-call-qa-lab
+npx github:rishinarayan28/voice-call-qa-lab#v1.0.0
 ```
 
 If npm asks "Ok to proceed?", type `y`. It then installs the app and guides you through four steps. **You can skip any of them, and the demo works straight away.**
@@ -41,7 +41,7 @@ It asks before each download or connection. It doesn't need your computer's pass
 
 On Windows, use `node "%USERPROFILE%\.voice-call-qa-lab\app\bin\voice-qa.mjs" demo`. Windows and Linux should run the demo only, and haven't been tested yet.
 
-To update, run the install command again. Your calls and keys are kept.
+To update, come back to this page and run the install command again: it always names the newest tested version. Your calls and keys are kept. See [what changed](CHANGELOG.md).
 
 ### Start with the demo
 It has 276 saved calls with sound, and needs no AI. Follow **Start Here**:
@@ -122,6 +122,8 @@ Call → text → checks → exact bad line → fix → test again
 - A Live Call reply takes about 3 to 5 seconds.
 
 ## More detail
+- [CHANGELOG.md](CHANGELOG.md): what changed in each version
+- [Issues](https://github.com/rishinarayan28/voice-call-qa-lab/issues): what's next. Report a problem or suggest an idea there, but never paste real customers' calls or details
 - [docs/DETAILS.md](docs/DETAILS.md): every test, result and known failure
 - [RICE.md](RICE.md): how the features were prioritised
 - [security/](security): the security scan reports. The newest features were added after the last scan.

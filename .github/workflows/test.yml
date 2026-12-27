@@ -1,0 +1,29 @@
+# Runs on every upload. The voice, microphone, live AI and Chrome page tests need a set-up Mac, so they run there before a release.
+name: Tests
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rules, security and Claude connection
+        run: npm test
+      - name: Install into an empty folder and use it
+        if: ${{ !cancelled() }}
+        run: npm run test:install

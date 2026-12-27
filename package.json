@@ -15,6 +15,9 @@
     "test": "node --test test/checks.test.mjs test/app-security.test.mjs test/mcp.test.mjs",
     "test:install": "node --test test/install.test.mjs",
     "test:ui": "node test/ui.mjs && node test/ui-more.mjs",
+    "test:ui1": "node test/ui.mjs",
+    "test:ui2": "node test/ui-more.mjs",
+    "release:check": "node tools/prepare-release.mjs",
     "calls": "node tools/run-calls.mjs"
   }
 }

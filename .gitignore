@@ -9,3 +9,13 @@ data/reviews/
 data/rules.json
 data/*.log
 data/server.pid
+data/archive/
+data/runs/own-*
+data/runs/live-*
+data/tags/own-*
+data/tags/live-*
+voice/samples/
+.private-words
+.DS_Store
+__pycache__/
+node_modules/

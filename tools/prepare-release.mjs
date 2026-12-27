@@ -15,7 +15,7 @@ if (git(root, "status", "--porcelain").trim()) stop("there are unsaved changes h
 if (git(pub, "diff", "--name-only").trim() || git(pub, "ls-files", "--others", "--exclude-standard").trim()) stop(`someone edited ${pub} directly. Move those edits into this folder first, or they would be lost.`);
 const read = f => readFile(join(root, f), "utf8"), v = JSON.parse(await read("package.json")).version;
 for (const [f, want] of [["README.md", `voice-call-qa-lab#v${v}\n`], ["CHANGELOG.md", `\n## ${v} (`], ["tools/mcp.mjs", `version: "${v}"`]]) if (!(await read(f)).includes(want)) stop(`${f} doesn't name version ${v}, which is the version in package.json.`);
-git(pub, "fetch", "--quiet", "origin"); if (git(pub, "rev-parse", "HEAD") !== git(pub, "rev-parse", "origin/main")) stop("the public copy and GitHub are not on the same version.");
+git(pub, "fetch", "--quiet", "origin"); if (git(pub, "rev-parse", "HEAD") !== git(pub, "rev-parse", "@{upstream}")) stop("the public copy and GitHub are not on the same version.");
 
 // 2. Every test, all at once. Each group uses its own port and its own empty data folder.
 const run = name => new Promise(done => { const t = Date.now(), p = spawn("npm", ["run", "--silent", name], { cwd: root }); let out = ""; p.stdout.on("data", d => out += d); p.stderr.on("data", d => out += d); p.on("error", e => done({ name, bad: true, out: e.message })); p.on("close", code => { console.log(`${code ? "FAIL" : "PASS"}  ${name}  (${Math.round((Date.now() - t) / 1000)} s)`); done({ name, bad: code !== 0, out }); }); });

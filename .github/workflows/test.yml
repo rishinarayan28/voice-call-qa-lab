@@ -7,6 +7,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency: # a newer upload replaces an older run on the same branch
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   test:
     strategy:
